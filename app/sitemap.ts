@@ -5,6 +5,8 @@ import { SITE } from '@/lib/siteData';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  /* זמן הבנייה הוא רק ממלא מקום. ב-CI הסקריפט scripts/sitemap-lastmod.mjs
+     מחליף אותו בתאריך שבו התוכן של כל עמוד השתנה בפועל. */
   const now = new Date().toISOString();
 
   /* שלושת העמודים הסטטיים מוגשים בכתובת עברית דרך rewrite ב-.htaccess,

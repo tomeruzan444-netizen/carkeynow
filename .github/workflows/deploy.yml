@@ -29,6 +29,13 @@ jobs:
       - name: Build static site
         run: npm run build
 
+      # lastmod = when the page's content last changed, not the build time.
+      # Compares each page with the previous deploy (the deploy branch).
+      - name: Content-based lastmod in sitemap
+        run: |
+          git fetch --depth=1 origin deploy:refs/remotes/origin/deploy || true
+          node scripts/sitemap-lastmod.mjs origin/deploy
+
       - name: Copy .htaccess into build output
         run: cp .htaccess out/.htaccess
 
