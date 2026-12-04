@@ -6,7 +6,7 @@
 > מה בדיוק התבקש ואילו בדיקות הורצו - המידע הזה לא נשמר בזמן אמת.
 > ליומנים המלאים ראו `worklog/YYYY-MM-DD.md`.
 
-טווח: 2026-06-02 עד 2026-12-04 | 300 קומיטים ב-95 ימי עבודה
+טווח: 2026-06-02 עד 2026-12-04 | 302 קומיטים ב-95 ימי עבודה
 
 ## סיכום חודשי
 
@@ -18,13 +18,13 @@
 | 2026-09 | 14 | 36 |
 | 2026-10 | 16 | 49 |
 | 2026-11 | 13 | 34 |
-| 2026-12 | 1 | 19 |
+| 2026-12 | 1 | 21 |
 
 ## פירוט לפי יום
 
 ### 2026-12-04
 
-19 קומיטים | 24 קבצים | ניווט וקישורים, שאלות ותשובות, תוכן עמודים, תיעוד, תמונות, תשתית
+21 קומיטים | 24 קבצים | ניווט וקישורים, שאלות ותשובות, תוכן עמודים, תיעוד, תמונות, תשתית
 
 - `25dd989b` 13:01 - feat(content): new page, car key duplication in Binyamina *(4 קבצים)*
 - `b4b50d7f` 13:03 - docs(worklog): the Binyamina page is live *(4 קבצים)*
@@ -45,6 +45,8 @@
 - `294f9989` 16:57 - content(subaru): add remote-head key and smart-key photos, 2 links, 2 FAQs *(4 קבצים)*
 - `57e98a1a` 16:59 - docs(worklog): Subaru page images are live *(3 קבצים)*
 - `f437df12` 17:01 - content(jeep): add old round-head key and flip-key photos, 2 FAQs *(4 קבצים)*
+- `91938cd6` 17:04 - docs(worklog): Jeep page images are live *(3 קבצים)*
+- `c1326bba` 17:30 - Weave GSC search phrases into 53 pages, additively *(1 קבצים)*
 
 ### 2026-11-30
 
