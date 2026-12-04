@@ -6,7 +6,7 @@
 > מה בדיוק התבקש ואילו בדיקות הורצו - המידע הזה לא נשמר בזמן אמת.
 > ליומנים המלאים ראו `worklog/YYYY-MM-DD.md`.
 
-טווח: 2026-06-02 עד 2026-12-04 | 286 קומיטים ב-95 ימי עבודה
+טווח: 2026-06-02 עד 2026-12-04 | 288 קומיטים ב-95 ימי עבודה
 
 ## סיכום חודשי
 
@@ -18,19 +18,21 @@
 | 2026-09 | 14 | 36 |
 | 2026-10 | 16 | 49 |
 | 2026-11 | 13 | 34 |
-| 2026-12 | 1 | 5 |
+| 2026-12 | 1 | 7 |
 
 ## פירוט לפי יום
 
 ### 2026-12-04
 
-5 קומיטים | 12 קבצים | ניווט וקישורים, שאלות ותשובות, תוכן עמודים, תיעוד, תמונות, תשתית
+7 קומיטים | 15 קבצים | ניווט וקישורים, שאלות ותשובות, תוכן עמודים, תיעוד, תמונות, תשתית
 
 - `25dd989b` 13:01 - feat(content): new page, car key duplication in Binyamina *(4 קבצים)*
 - `b4b50d7f` 13:03 - docs(worklog): the Binyamina page is live *(4 קבצים)*
 - `a6cb3153` 13:16 - feat(content): new brand page, Isuzu key duplication *(4 קבצים)*
 - `11a41656` 13:19 - docs(worklog): the Isuzu page is live *(4 קבצים)*
 - `9b08907a` 13:46 - feat(content): two key photos on the Toyota page *(4 קבצים)*
+- `9831aa43` 13:48 - docs(worklog): Toyota page images are live *(3 קבצים)*
+- `745840d7` 13:55 - feat(content): three key photos on the Nissan page *(5 קבצים)*
 
 ### 2026-11-30
 
