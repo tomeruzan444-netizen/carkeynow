@@ -188,7 +188,7 @@ export default function FloatingContact() {
                 </button>
 
                 <p className="text-center text-xs text-gray-400">
-                  זמינות 24/7 - מגיעים תוך 20 דקות
+                  זמינות 24/7 - מגיעים תוך 40 דקות לכל היותר
                 </p>
               </form>
             )}

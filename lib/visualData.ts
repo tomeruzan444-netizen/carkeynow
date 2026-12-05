@@ -20,9 +20,9 @@ export const keyDupProcess: Step[] = [
 export const keyDupComparison: CompRow[] = [
   { criterion: 'זמן המתנה',      us: '20-60 דקות',   usColor: 'green',  alt: '3-7 ימים',      altColor: 'red'    },
   { criterion: 'הגעה לבית/עבודה', us: 'כן, תמיד',    usColor: 'green',  alt: 'לא',            altColor: 'red'    },
-  { criterion: 'עלות מפתח שבב',  us: '₪400-₪700',   usColor: 'green',  alt: '₪800-₪2,000',   altColor: 'red'    },
-  { criterion: 'עלות Smart Key',  us: '₪800-₪1,500', usColor: 'green',  alt: '₪1,500-₪3,000', altColor: 'red'    },
-  { criterion: 'אחריות',         us: 'בכתב 30 יום',  usColor: 'green',  alt: 'אחריות יצרן',   altColor: 'blue'   },
+  { criterion: 'עלות מפתח שבב',  us: '₪400-₪550',   usColor: 'green',  alt: '₪800-₪2,000',   altColor: 'red'    },
+  { criterion: 'עלות Smart Key',  us: '₪550-₪1,200', usColor: 'green',  alt: '₪1,500-₪3,000', altColor: 'red'    },
+  { criterion: 'אחריות',         us: 'בכתב, חצי שנה',  usColor: 'green',  alt: 'אחריות יצרן',   altColor: 'blue'   },
   { criterion: 'זמינות',         us: '24/7',          usColor: 'green',  alt: 'שעות סוכנות',   altColor: 'orange' },
 ];
 
@@ -38,8 +38,8 @@ export const keyTypes: FeatCard[] = [
 export const keyStats: Stat[] = [
   { value: '10+',   label: 'שנות ניסיון', sub: 'מאות לקוחות מרוצים' },
   { value: '24/7',  label: 'זמינות', sub: 'כולל שבתות וחגים' },
-  { value: '20 דק׳', label: 'הגעה ממוצעת', sub: 'בערים הגדולות' },
-  { value: '100%',  label: 'אחריות', sub: 'בכתב על כל עבודה' },
+  { value: 'עד 40 דק׳', label: 'זמן הגעה', sub: 'בחירום עד 20 דק׳' },
+  { value: 'חצי שנה', label: 'אחריות', sub: 'בכתב על כל עבודה' },
 ];
 
 // ─── SWITCH REPAIR ────────────────────────────────────────────────────
@@ -66,7 +66,7 @@ export const switchComparison: CompRow[] = [
   { criterion: 'החלפת סוויץ מלאה',      us: '₪800-₪1,500', usColor: 'green',  alt: '₪1,500-₪3,000', altColor: 'red'    },
   { criterion: 'הגעה לבית',             us: 'כן',           usColor: 'green',  alt: 'לא',            altColor: 'red'    },
   { criterion: 'זמן המתנה',             us: '1-2 שעות',     usColor: 'green',  alt: '3-7 ימי עסקים', altColor: 'red'    },
-  { criterion: 'אחריות',                us: '6 חודשים',     usColor: 'green',  alt: 'אחריות יצרן',   altColor: 'blue'   },
+  { criterion: 'אחריות',                us: 'בכתב, חצי שנה',     usColor: 'green',  alt: 'אחריות יצרן',   altColor: 'blue'   },
 ];
 
 // ─── ALARM (KODAN) ────────────────────────────────────────────────────
@@ -90,7 +90,7 @@ export const alarmProcess: Step[] = [
 
 export const alarmStats: Stat[] = [
   { value: '8-15', label: 'שנות חיי קודן', sub: 'עם תחזוקה נכונה' },
-  { value: '₪400', label: 'מחיר התקנה', sub: 'בסיסי כולל ציוד' },
+  { value: '₪450', label: 'מחיר התקנה', sub: 'בסיסי כולל ציוד' },
   { value: '45 דק׳', label: 'זמן התקנה', sub: 'ממוצע לקודן רגיל' },
   { value: '0 נזק', label: 'לחיווט מקורי', sub: 'ללא חיתוך חוטים' },
 ];
@@ -397,7 +397,7 @@ export const lockoutStats: Stat[] = [
   { value: '99%', label: 'ללא נזק לרכב', sub: 'פתיחה מקצועית בלבד' },
   { value: '8 דק׳', label: 'זמן פתיחה ממוצע', sub: 'מרגע ההגעה' },
   { value: '24/7', label: 'זמינות', sub: 'כולל שבתות' },
-  { value: '₪250', label: 'מחיר מתחיל', sub: 'רכב פרטי רגיל' },
+  { value: '₪350', label: 'מחיר מתחיל', sub: 'רכב פרטי רגיל' },
 ];
 
 // ─── REMOTE / SHELT ───────────────────────────────────────────────────
@@ -429,7 +429,7 @@ export const lostKeyTabs: TabItem[] = [
 export const lostKeyComparison: CompRow[] = [
   { criterion: 'זמן המתנה',       us: '45-90 דקות',   usColor: 'green',  alt: '3-7 ימים',       altColor: 'red'    },
   { criterion: 'הגעה לבית',       us: 'כן, בכל מקום', usColor: 'green',  alt: 'צריך לגרור',      altColor: 'red'    },
-  { criterion: 'מחיר מפתח שבב',   us: '₪500-₪900',   usColor: 'green',  alt: '₪1,000-₪2,000', altColor: 'red'    },
+  { criterion: 'שחזור מפתח שבב',  us: '₪600-₪900',   usColor: 'green',  alt: '₪1,000-₪2,000', altColor: 'red'    },
   { criterion: 'ניטרול מפתח ישן', us: 'כן, אפשרי',    usColor: 'green',  alt: 'כן, בתשלום נפרד', altColor: 'orange' },
   { criterion: 'זמינות',          us: '24/7',          usColor: 'green',  alt: 'שעות עבודה',      altColor: 'orange' },
 ];
@@ -616,7 +616,7 @@ export const oaValueCards: FeatCard[] = [
   { title: "ניתוק מעגל התנעה", desc: "התוספת היחידה שהופכת מודיע למונע. 250-400 שקל. הראשונה שנמליץ עליה." },
   { title: "סירנה עם סוללת גיבוי", desc: "עובדת גם אם נותק המצבר. קריטית בחניית רחוב, פחות בחצר מגודרת." },
   { title: "זמן התקנה", desc: "לא רכיב בכלל, והפריט שהכי קל לחסוך בו. 90 דקות מול 45 לא נראות ביום ההתקנה." },
-  { title: "שלט מעל שניים", desc: "150-250 שקל לשלט שיישאר במגירה. הגיוני רק אם יש שלושה נהגים ומעלה." },
+  { title: "שלט מעל שניים", desc: "200-300 שקל לשלט שיישאר במגירה. הגיוני רק אם יש שלושה נהגים ומעלה." },
   { title: "מודול GSM ומנוי", desc: "ערכו בשחזור אחרי גניבה. 1,000-2,000 שקל מנוי בשלוש שנים, לפי מקום החניה." },
   { title: "סירנה חזקה יותר", desc: "מעל רמה מסוימת דציבלים לא מוסיפים הגנה, רק מטרד וסיכוי שתכבו אותה." },
 ];
@@ -1349,10 +1349,10 @@ export function getVisualSections(slug: string): VisualSection[] {
         rows: [
           { criterion: 'זמן המתנה',          us: '20-75 דקות',    usColor: 'green', alt: '5-10 ימי עסקים', altColor: 'red' },
           { criterion: 'הגעה לבית',           us: 'כן, תמיד',     usColor: 'green', alt: 'לא',             altColor: 'red' },
-          { criterion: 'מחיר Smart Key',      us: '1,000-1,700 ₪', usColor: 'green', alt: '1,800-4,000 ₪',  altColor: 'red' },
+          { criterion: 'מחיר Smart Key',      us: '550-1,200 ₪', usColor: 'green', alt: '1,800-4,000 ₪',  altColor: 'red' },
           { criterion: 'Display Key',          us: '1,500-2,500 ₪', usColor: 'green', alt: '2,500-5,000 ₪',  altColor: 'red' },
           { criterion: 'זמינות',              us: '24/7',          usColor: 'green', alt: 'שעות סוכנות',     altColor: 'orange' },
-          { criterion: 'אחריות',              us: 'בכתב 30 יום',  usColor: 'green', alt: 'אחריות יצרן',     altColor: 'blue' },
+          { criterion: 'אחריות',              us: 'בכתב, חצי שנה',  usColor: 'green', alt: 'אחריות יצרן',     altColor: 'blue' },
         ] as CompRow[]
       } },
       { type: 'features', heading: 'סוגי מפתחות BMW שאנחנו מטפלים בהם', data: { cols: 3 as 3, cards: [
@@ -1385,8 +1385,8 @@ export function getVisualSections(slug: string): VisualSection[] {
         colUs: 'מפתח עכשיו', colAlt: 'סוכנות הונדה',
         rows: [
           { criterion: 'זמן המתנה',        us: '20-65 דקות',   usColor: 'green', alt: '3-7 ימים',      altColor: 'red' },
-          { criterion: 'מחיר Civic Smart', us: '900-1,400 ₪',  usColor: 'green', alt: '1,500-2,500 ₪', altColor: 'red' },
-          { criterion: 'Civic ישן עם שבב', us: '400-650 ₪',    usColor: 'green', alt: '700-1,200 ₪',   altColor: 'red' },
+          { criterion: 'מחיר Civic Smart', us: '550-1,200 ₪',  usColor: 'green', alt: '1,500-2,500 ₪', altColor: 'red' },
+          { criterion: 'Civic ישן עם שבב', us: '400-550 ₪',    usColor: 'green', alt: '700-1,200 ₪',   altColor: 'red' },
           { criterion: 'הגעה לבית',        us: 'כן',           usColor: 'green', alt: 'לא',             altColor: 'red' },
           { criterion: 'זמינות',           us: '24/7',         usColor: 'green', alt: 'שעות עסקים',     altColor: 'orange' },
         ] as CompRow[]
@@ -1401,7 +1401,7 @@ export function getVisualSections(slug: string): VisualSection[] {
         { value: '400-1,600', label: 'מחיר שכפול', sub: 'שקל לפי הדגם' },
         { value: 'VAG', label: 'קבוצת יצרן', sub: 'VW, Audi, Seat, Skoda' },
         { value: '30-70', label: 'דק׳ שכפול', sub: 'בשטח, ללא גרירה' },
-        { value: '100%', label: 'אחריות', sub: 'בכתב, 30 יום' },
+        { value: 'חצי שנה', label: 'אחריות', sub: 'בכתב על כל עבודה' },
       ] as Stat[] },
       { type: 'process', heading: 'שכפול מפתח סקודה - תהליך VAG', data: [
         { title: 'זיהוי דור ה-Immo', desc: 'סקודה עברה ממערכת Immo2 ב-99 דרך Immo3, ועד ל-MED9 בדגמים חדשים. זיהוי מדויק קריטי.' as string, duration: '5 דק׳' },
@@ -1413,8 +1413,8 @@ export function getVisualSections(slug: string): VisualSection[] {
       { type: 'comparison', heading: 'אנחנו מול סוכנות סקודה', data: {
         colUs: 'מפתח עכשיו', colAlt: 'סוכנות סקודה',
         rows: [
-          { criterion: 'מחיר Octavia Flip Key', us: '500-750 ₪',    usColor: 'green', alt: '900-1,500 ₪',  altColor: 'red' },
-          { criterion: 'Smart Key Kodiaq',      us: '800-1,300 ₪',  usColor: 'green', alt: '1,500-2,500 ₪', altColor: 'red' },
+          { criterion: 'מחיר Octavia Flip Key', us: '400-550 ₪',    usColor: 'green', alt: '900-1,500 ₪',  altColor: 'red' },
+          { criterion: 'Smart Key Kodiaq',      us: '550-1,200 ₪',  usColor: 'green', alt: '1,500-2,500 ₪', altColor: 'red' },
           { criterion: 'זמן המתנה',             us: '30-70 דקות',   usColor: 'green', alt: '3-7 ימים',      altColor: 'red' },
           { criterion: 'הגעה לבית',             us: 'כן',           usColor: 'green', alt: 'לא',             altColor: 'red' },
           { criterion: 'זמינות',                us: '24/7',         usColor: 'green', alt: 'שעות עסקים',     altColor: 'orange' },

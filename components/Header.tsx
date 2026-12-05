@@ -97,7 +97,7 @@ export default function Header() {
         style={{ background: '#f0f4f9', color: 'var(--primary)', borderBottom: '1px solid var(--border)' }}>
         <span>זמינות <strong>24/7</strong> כולל שבתות</span>
         <span className="w-px h-3 bg-gray-300" />
-        <span>הגעה תוך <strong>20 דקות</strong></span>
+        <span>הגעה עד <strong>40 דקות</strong></span>
         <span className="w-px h-3 bg-gray-300" />
         <span>מעודכן לחודש יוני <strong>2026</strong></span>
       </div>

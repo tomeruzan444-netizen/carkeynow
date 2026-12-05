@@ -374,7 +374,7 @@ function PhoneCta() {
   return (
     <div className="card p-4 text-sm text-center" dir="rtl">
       <p className="font-bold mb-1" style={{ color: 'var(--primary)' }}>מנעולן רכב 24/7</p>
-      <p className="text-gray-400 text-xs mb-3">הגעה תוך 20 דקות בממוצע</p>
+      <p className="text-gray-400 text-xs mb-3">הגעה עד 40 דקות, בחירום עד 20</p>
       <a href="tel:033822752" className="block w-full py-2 rounded font-bold text-white text-sm"
         style={{ background: 'var(--accent)' }}>
         03-382-2752

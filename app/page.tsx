@@ -25,7 +25,7 @@ const HERO_SERVICES = [
 ];
 
 const SERVICES_GRID = [
-  { title: 'פורץ רכבים',        href: '/פורץ-רכבים',        desc: 'פתיחת רכב נעול ללא נזק, הגעה תוך 20 דקות',       img: '/wp-images/שכפול-מפתח-לרכב-מפתח-עכשיו.webp' },
+  { title: 'פורץ רכבים',        href: '/פורץ-רכבים',        desc: 'פתיחת רכב נעול ללא נזק, בחירום הגעה תוך 20 דקות',       img: '/wp-images/שכפול-מפתח-לרכב-מפתח-עכשיו.webp' },
   { title: 'שחזור מפתח לרכב',   href: '/שחזור-מפתח-לרכב',   desc: 'שחזור ושכפול מפתחות לכל סוגי הרכבים',            img: '/wp-images/שכפול-מפתחות-לרכב-מפתח-עכשיו.webp' },
   { title: 'אבד מפתח לרכב',     href: '/אבד-מפתח-לרכב',     desc: 'פתרון מיידי ומקצועי לאובדן מפתח הרכב',           img: '/wp-images/מפתח-עכשיו.webp' },
   { title: 'התקנת קודנים לרכב', href: '/התקנת-קודן-לרכב',   desc: 'התקנה, תיקון וניתוק מערכות קודן לכל הרכבים',     img: '/wp-images/קודן-לרכב-תקול.webp' },
@@ -36,8 +36,8 @@ const SERVICES_GRID = [
 const STATS = [
   { value: '10+',   label: 'שנות ניסיון',     icon: 'award'  as IconName },
   { value: '24/7',  label: 'זמינות מלאה',     icon: 'clock'  as IconName },
-  { value: '100%',  label: 'אחריות בכתב',     icon: 'shield' as IconName },
-  { value: '20 דק׳', label: 'זמן הגעה ממוצע', icon: 'truck'  as IconName },
+  { value: 'חצי שנה', label: 'אחריות בכתב',     icon: 'shield' as IconName },
+  { value: 'עד 40 דק׳', label: 'זמן הגעה', icon: 'truck'  as IconName },
 ];
 
 type IconName =
@@ -202,10 +202,10 @@ export default function HomePage() {
           </h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {([
-              { title: 'הגעה מהירה',      body: 'ממוצע 20 דקות הגעה לכל הארץ, 24/7',       icon: 'bolt'   as IconName },
+              { title: 'הגעה מהירה',      body: 'עד 40 דקות ברוב המקרים, בחירום עד 20 דקות, 24/7',       icon: 'bolt'   as IconName },
               { title: 'ציוד ממוחשב',     body: 'מכונות מתקדמות לכל סוגי הרכבים והדגמים', icon: 'chip'   as IconName },
               { title: 'מחירים שקופים',   body: 'מחירון ברור ומראש, ללא הפתעות',          icon: 'tag'    as IconName },
-              { title: 'אחריות בכתב',     body: 'אחריות מלאה על כל עבודה ועל הציוד',       icon: 'shield' as IconName },
+              { title: 'אחריות בכתב',     body: 'אחריות בכתב לחצי שנה על כל עבודה ועל הציוד',       icon: 'shield' as IconName },
             ]).map((f) => (
               <div key={f.title} className="card p-5">
                 <div className="w-11 h-11 rounded-xl flex items-center justify-center mb-3" style={{ background: '#fff5eb' }}>
