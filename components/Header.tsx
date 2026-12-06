@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useState, useRef, useEffect } from 'react';
 import { SITE, NAV_SERVICES, NAV_CITIES, NAV_BRANDS } from '@/lib/siteData';
+import GoogleRatingBadge from './GoogleRating';
 
 type DropKey = 'services' | 'cities' | 'brands' | null;
 
@@ -51,13 +52,14 @@ export default function Header() {
               alt={SITE.name}
               width={180}
               height={48}
-              className="h-10 w-auto object-contain"
+              className="h-10 max-[380px]:h-8 w-auto object-contain"
               priority
             />
           </Link>
 
-          <div className="hidden sm:flex items-center gap-2">
-            <span className="text-xs opacity-60">שירות בכל הארץ</span>
+          <div className="hidden sm:flex items-center gap-3">
+            <GoogleRatingBadge />
+            <span className="text-xs opacity-60 hidden lg:inline">שירות בכל הארץ</span>
             <a href={`tel:${SITE.phone}`} style={{ background: 'var(--accent)' }}
               className="font-bold px-4 py-1.5 rounded text-sm hover:opacity-90 transition whitespace-nowrap">
               {SITE.phoneDisplay}
@@ -65,9 +67,10 @@ export default function Header() {
           </div>
 
           {/* Mobile */}
-          <div className="flex sm:hidden items-center gap-2">
+          <div className="flex sm:hidden items-center gap-2 max-[380px]:gap-1.5">
+            <GoogleRatingBadge compact />
             <a href={`tel:${SITE.phone}`} style={{ background: 'var(--accent)' }}
-              className="font-bold px-3 py-1.5 rounded text-sm whitespace-nowrap">
+              className="font-bold px-3 max-[380px]:px-2 py-1.5 rounded text-sm whitespace-nowrap">
               {SITE.phoneDisplay}
             </a>
             <button

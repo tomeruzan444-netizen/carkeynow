@@ -539,3 +539,24 @@ html { scroll-behavior: smooth; }
 .nearby-cities-link:hover { background: #fff7ed; border-color: var(--accent); }
 .home-city-link { display: block; padding: 7px 10px; border-radius: 6px; font-size: 14px; color: var(--primary); text-decoration: none; transition: background .15s; }
 .home-city-link:hover { background: #fff7ed; color: var(--accent); }
+
+/* ── תג דירוג גוגל בפס העליון ── */
+.g-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 32px; padding: 0 12px 0 10px;
+  background: #fff; color: #202124;
+  border-radius: 999px;
+  box-shadow: 0 1px 2px rgba(0,0,0,.18), 0 0 0 1px rgba(255,255,255,.35);
+  font-family: Arial, 'Heebo', sans-serif; line-height: 1;
+  white-space: nowrap; text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.g-badge:hover { transform: translateY(-1px); box-shadow: 0 3px 8px rgba(0,0,0,.25), 0 0 0 1px rgba(255,255,255,.5); }
+.g-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.g-badge__score { font-weight: 700; font-size: 14px; letter-spacing: .2px; }
+.g-badge__stars { display: inline-flex; gap: 1px; line-height: 0; }
+.g-badge__label { font-size: 12px; color: #5f6368; font-weight: 500; }
+.g-badge--compact { height: 28px; padding: 0 8px; gap: 4px; }
+.g-badge--compact .g-badge__score { font-size: 13px; }
+@media (max-width: 380px) { .g-badge--compact { padding: 0 7px; gap: 3px; } }
+@media (max-width: 330px) { .g-badge--compact .g-badge__score { display: none; } }
