@@ -1,7 +1,14 @@
-/* תג דירוג גוגל לפס העליון. מקשר לפרופיל העסק האמיתי בגוגל, כך שכל
-   גולש יכול לאמת את הדירוג בלחיצה.
-   בכוונה בלי מספר ביקורות (אין לנו מספר מאומת) ובלי סכמת aggregateRating:
-   גוגל אינו מציג כוכבים לדירוג שעסק מפרסם על עצמו, וסכמה כזו היא הפרה. */
+/* תג דירוג גוגל לפס העליון, ומקור יחיד לנתוני הדירוג.
+   GOOGLE_RATING הוא המקור לשני מקומות: התג הגלוי בכל עמוד, וסכמת
+   aggregateRating של ישות העסק ב-app/layout.tsx. גוגל דורש שכל נתון
+   בסכמה יופיע גם בעמוד, ולכן אין להציג מספר אחד בתג ומספר אחר בסכמה.
+   המספרים מועתקים מפרופיל העסק בגוגל. לעדכן כשמצטרפות ביקורות. */
+
+export const GOOGLE_RATING = {
+  value: '5.0',
+  count: 10,
+  checkedOn: '2026-12-06',
+} as const;
 
 export const GOOGLE_PROFILE_URL = 'https://www.google.com/maps?cid=8913413791239670434';
 
@@ -28,27 +35,30 @@ export function Stars({ size = 15, className = 'gr-stars' }: { size?: number; cl
   );
 }
 
-/* compact: גרסת נייד, G + 5.0 + כוכב אחד, כדי לא לדחוק את הלוגו והטלפון */
+/* compact: גרסת נייד, G + 5.0 + כוכב + (10), כדי לא לדחוק את הלוגו והטלפון */
 export default function GoogleRatingBadge({ compact = false }: { compact?: boolean }) {
   return (
     <a
       href={GOOGLE_PROFILE_URL}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="דירוג 5.0 מתוך 5 בגוגל. לצפייה בביקורות בפרופיל העסק בגוגל"
+      aria-label={`דירוג ${GOOGLE_RATING.value} מתוך 5 בגוגל, ${GOOGLE_RATING.count} ביקורות. לצפייה בביקורות בפרופיל העסק בגוגל`}
       title="הדירוג שלנו בגוגל"
       className={`g-badge${compact ? ' g-badge--compact' : ''}`}
     >
       <GoogleG size={compact ? 16 : 18} />
-      <span className="g-badge__score">5.0</span>
+      <span className="g-badge__score">{GOOGLE_RATING.value}</span>
       {compact ? (
-        <svg width="13" height="13" viewBox="0 0 20 20" fill="#fbbc04" aria-hidden="true">
+        <svg className="g-badge__star" width="13" height="13" viewBox="0 0 20 20" fill="#fbbc04" aria-hidden="true">
           <path d="M10 1.6l2.47 5.01 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8z" />
         </svg>
+      ) : null}
+      {compact ? (
+        <span className="g-badge__count">({GOOGLE_RATING.count})</span>
       ) : (
         <>
           <Stars size={13} className="g-badge__stars" />
-          <span className="g-badge__label">בגוגל</span>
+          <span className="g-badge__label">{GOOGLE_RATING.count} ביקורות בגוגל</span>
         </>
       )}
     </a>

@@ -7,6 +7,7 @@ import Footer from '@/components/Footer';
 import FloatingContact from '@/components/FloatingContact';
 import { SITE } from '@/lib/siteData';
 import { AUTHOR, COFOUNDER } from '@/lib/author';
+import { GOOGLE_RATING, GOOGLE_PROFILE_URL } from '@/components/GoogleRating';
 
 const rubik = Rubik({
   subsets: ['hebrew', 'latin'],
@@ -118,6 +119,15 @@ function OrganizationSchema() {
             dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],
             opens: '00:00',
             closes: '23:59',
+          },
+          hasMap: GOOGLE_PROFILE_URL,
+          // אותם מספרים שמוצגים בתג הדירוג בכל עמוד (components/GoogleRating.tsx)
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: GOOGLE_RATING.value,
+            reviewCount: GOOGLE_RATING.count,
+            bestRating: '5',
+            worstRating: '1',
           },
           priceRange: '₪₪',
           description: DEFAULT_DESC,

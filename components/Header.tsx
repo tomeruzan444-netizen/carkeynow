@@ -52,7 +52,7 @@ export default function Header() {
               alt={SITE.name}
               width={180}
               height={48}
-              className="h-10 max-[380px]:h-8 w-auto object-contain"
+              className="h-10 max-[380px]:h-7 w-auto object-contain"
               priority
             />
           </Link>
