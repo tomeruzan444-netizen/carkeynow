@@ -1299,6 +1299,10 @@ export function getVisualSections(slug: string): VisualSection[] {
     ];
   }
 
+  // פורץ רכבים בהוד השרון: עמוד לפי כללי העמודים החדשים. האינפוגרפיקה
+  // והנתונים בגוף העמוד, ולכן בלי הבלוקים הכלליים של עמודי הפורץ.
+  if (slug === 'פורץ-רכבים-בהוד-השרון') return [];
+
   // Lockout by city
   if (slug.startsWith('פורץ-רכבים-ב')) {
     return [
