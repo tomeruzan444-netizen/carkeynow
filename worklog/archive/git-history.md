@@ -6,7 +6,7 @@
 > מה בדיוק התבקש ואילו בדיקות הורצו - המידע הזה לא נשמר בזמן אמת.
 > ליומנים המלאים ראו `worklog/YYYY-MM-DD.md`.
 
-טווח: 2026-06-02 עד 2026-12-04 | 304 קומיטים ב-95 ימי עבודה
+טווח: 2026-06-02 עד 2026-12-09 | 317 קומיטים ב-99 ימי עבודה
 
 ## סיכום חודשי
 
@@ -18,13 +18,45 @@
 | 2026-09 | 14 | 36 |
 | 2026-10 | 16 | 49 |
 | 2026-11 | 13 | 34 |
-| 2026-12 | 1 | 23 |
+| 2026-12 | 5 | 36 |
 
 ## פירוט לפי יום
 
+### 2026-12-09
+
+1 קומיטים | 6 קבצים | בלוקים ויזואליים, ניווט וקישורים, שאלות ותשובות, תבנית ועיצוב, תוכן עמודים
+
+- `f263abc3` 16:47 - עמוד חדש: פורץ רכבים בגבעתיים *(6 קבצים)*
+
+### 2026-12-07
+
+4 קומיטים | 9 קבצים | בלוקים ויזואליים, ניווט וקישורים, שאלות ותשובות, תבנית ועיצוב, תוכן עמודים, תיעוד, תמונות, תשתית
+
+- `14e5af7a` 12:00 - New page: פורץ רכבים בהוד השרון *(7 קבצים)*
+- `cb2d9030` 12:01 - worklog: Hod Hasharon lockout page deploy note *(1 קבצים)*
+- `d01e5ee8` 15:06 - Remove locksmith license image from the site *(3 קבצים)*
+- `b0968479` 15:08 - worklog: license image removal *(1 קבצים)*
+
+### 2026-12-06
+
+5 קומיטים | 7 קבצים | רכיבים, תבנית ועיצוב, תיעוד, תשתית
+
+- `fec9375b` 13:53 - Header: Google rating badge on every page *(4 קבצים)*
+- `b5160c2f` 14:16 - Rating schema: aggregateRating 5.0 / 10 reviews from the Google profile *(4 קבצים)*
+- `f69a168b` 14:25 - worklog: Google rating badge and schema *(1 קבצים)*
+- `181d4931` 18:07 - Add 2-image galleries to 28 pages that had no images *(2 קבצים)*
+- `2bd25389` 18:12 - worklog: galleries deploy note *(1 קבצים)*
+
+### 2026-12-05
+
+2 קומיטים | 14 קבצים | בלוקים ויזואליים, ניווט וקישורים, רכיבים, שאלות ותשובות, תבנית ועיצוב, תוכן עמודים, תיעוד, תשתית
+
+- `e8ec24b3` 17:20 - Unify prices, warranty and arrival times across the site *(14 קבצים)*
+- `11ac2b46` 19:29 - worklog: price consistency deploy *(1 קבצים)*
+
 ### 2026-12-04
 
-23 קומיטים | 28 קבצים | דיפלוי, ניווט וקישורים, סקריפטים, שאלות ותשובות, תבנית ועיצוב, תוכן עמודים, תיעוד, תמונות, תשתית
+24 קומיטים | 28 קבצים | דיפלוי, ניווט וקישורים, סקריפטים, שאלות ותשובות, תבנית ועיצוב, תוכן עמודים, תיעוד, תמונות, תשתית
 
 - `25dd989b` 13:01 - feat(content): new page, car key duplication in Binyamina *(4 קבצים)*
 - `b4b50d7f` 13:03 - docs(worklog): the Binyamina page is live *(4 קבצים)*
@@ -49,6 +81,7 @@
 - `c1326bba` 17:30 - Weave GSC search phrases into 53 pages, additively *(1 קבצים)*
 - `23ad08ae` 17:32 - worklog: GSC phrases woven into 53 pages *(3 קבצים)*
 - `75b75b19` 17:42 - Sitemap lastmod reflects real content changes, not build time *(4 קבצים)*
+- `918d601e` 17:45 - worklog: content-based sitemap lastmod *(3 קבצים)*
 
 ### 2026-11-30
 
