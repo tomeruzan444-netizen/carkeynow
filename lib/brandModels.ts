@@ -37,6 +37,7 @@ export const BRAND_MODELS: Record<string, BrandModels> = {
   'שכפול-מפתח-לקאדילק': { name: 'קאדילק', models: ["ATS","CTS","XTS","CT4","CT5","CT6","SRX","XT4","XT5","XT6","אסקלייד (Escalade)","ליריק (Lyriq)","BLS","STS","DTS"] },
   'שכפול-מפתח-לדייהטסו': { name: 'דייהטסו', models: ["סיריון (Sirion)","טריוס (Terios)","מטריה (Materia)","קואורה (Cuore)","YRV","צ'ארד (Charade)","מוב (Move)","קופן (Copen)","גראן מקס (Gran Max)","אפלאוז (Applause)","פרוזה (Feroza)","רוקי (Rocky)"] },
   'שכפול-מפתח-לגילי': { name: 'גילי', models: ["אמגרנד (Emgrand)","קולריי (Coolray)","ג'יאומטרי C (Geometry C)","אטלס (Atlas)","אטלס פרו (Atlas Pro)","טוגלה (Tugella)","מונג'רו (Monjaro)","GX3"] },
+  'שכפול-מפתח-לאומודה': { name: 'אומודה', models: ["אומודה 5 (Omoda 5)","אומודה E5 (Omoda E5)"] },
   'שכפול-מפתח-לצרי': { name: "צ'רי", models: ["טיגו 2 (Tiggo 2)","טיגו 3 (Tiggo 3)","טיגו 4 (Tiggo 4)","טיגו 7 (Tiggo 7)","טיגו 8 (Tiggo 8)","אריזו (Arrizo)","אומודה 5 (Omoda 5)","eQ","QQ"] },
   'שכפול-מפתח-לדודג': { name: "דודג'", models: ["ראם (Ram)","צ'לנג'ר (Challenger)","צ'ארג'ר (Charger)","דוראנגו (Durango)","ג'ורני (Journey)","ניטרו (Nitro)","קליבר (Caliber)","גרנד קרוואן (Grand Caravan)","אבנג'ר (Avenger)","דארט (Dart)"] },
   'שכפול-מפתח-לגיפ': { name: "ג'יפ", models: ["רנגלר (Wrangler)","גרנד צ'ירוקי (Grand Cherokee)","צ'ירוקי (Cherokee)","קומפאס (Compass)","רנגייד (Renegade)","קומנדר (Commander)","גלדיאטור (Gladiator)","אוונגר (Avenger)","פטריוט (Patriot)"] },

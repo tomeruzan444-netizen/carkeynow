@@ -443,6 +443,7 @@ const NEUTRAL_BRAND: Record<string, { name: string; kind: 'flip' | 'smart' }> = 
   'שכפול-מפתח-לאינפיניטי': { name: 'אינפיניטי', kind: 'smart' },
   'שכפול-מפתח-ל-MG': { name: 'MG', kind: 'smart' },
   'שכפול-מפתח-לצרי': { name: "צ'רי", kind: 'smart' },
+  'שכפול-מפתח-לאומודה': { name: 'אומודה', kind: 'smart' },
   'שכפול-מפתח-לגילי': { name: "ג'ילי", kind: 'smart' },
   'שכפול-מפתח-לסקייוול': { name: 'סקייוול', kind: 'smart' },
 };
