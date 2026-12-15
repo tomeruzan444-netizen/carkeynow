@@ -89,6 +89,7 @@ const BRANDS: NavItem[] = [
   { label: 'שכפול מפתח לסיאט',       href: '/שכפול-מפתח-לסיאט' },
   { label: 'שכפול מפתח ללנד רובר',   href: '/שכפול-מפתח-ללנד-רובר' },
   { label: 'שכפול מפתח לאומודה',     href: '/שכפול-מפתח-לאומודה' },
+  { label: 'שכפול מפתח ל-BYD',       href: '/שכפול-מפתח-ל-BYD' },
 ];
 
 const KODAN_SERVICES: NavItem[] = [

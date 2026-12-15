@@ -1154,6 +1154,9 @@ export function getVisualSections(slug: string): VisualSection[] {
   // שכפול מפתח לאומודה: עמוד לפי כללי העמודים החדשים, האינפוגרפיקה בגוף העמוד
   if (slug === 'שכפול-מפתח-לאומודה') return [];
 
+  // שכפול מפתח ל-BYD: עמוד לפי כללי העמודים החדשים, האינפוגרפיקה בגוף העמוד
+  if (slug === 'שכפול-מפתח-ל-BYD') return [];
+
   // Brand pages (generic)
   if (slug.startsWith('שכפול-מפתח-ל') && !slug.startsWith('שכפול-מפתח-לרכב')) {
     return [
