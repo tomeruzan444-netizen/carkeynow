@@ -1,5 +1,14 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SITE } from '@/lib/siteData';
+
+// עמוד 404 לא אמור להיכנס לאינדקס ולא להצביע לדף הבית כקנוני.
+// בלי זה הוא קיבל מה-layout גם index,follow וגם canonical לדף הבית.
+export const metadata: Metadata = {
+  title: { absolute: 'הדף לא נמצא | מפתח עכשיו' },
+  robots: { index: false, follow: true },
+  alternates: { canonical: null },
+};
 
 export default function NotFound() {
   return (

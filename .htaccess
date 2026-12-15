@@ -24,6 +24,12 @@ AddDefaultCharset UTF-8
   RewriteRule .* /%D7%A9%D7%9B%D7%A4%D7%95%D7%9C-%D7%9E%D7%A4%D7%AA%D7%97-%D7%9C%D7%A8%D7%9B%D7%91-%D7%91%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%9F/ [R=301,L,NE]
   RewriteRule ^שכפול-מפתח-לרכב-באש-העין(/)?$ /שכפול-מפתח-לרכב-בראש-העין/ [R=301,L,NE]
 
+  # 301: שני עמודי קודן במודיעין התחרו זה בזה (נמצא בבדיקת הקישורים, 2026-12-15).
+  # הכפול אוחד לעמוד הראשי, שיש לו יותר קישורים נכנסים ויותר תוכן.
+  RewriteCond %{REQUEST_URI} ^/%D7%A7%D7%95%D7%93%D7%9F-%D7%9C%D7%A8%D7%9B%D7%91-%D7%91%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F-2/?$ [NC]
+  RewriteRule .* /%D7%A7%D7%95%D7%93%D7%9F-%D7%9C%D7%A8%D7%9B%D7%91-%D7%91%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F/ [R=301,L,NE]
+  RewriteRule ^קודן-לרכב-במודיעין-2(/)?$ /קודן-לרכב-במודיעין/ [R=301,L,NE]
+
   # Serve exact file
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule ^ - [L]
@@ -104,4 +110,16 @@ AddDefaultCharset UTF-8
   <FilesMatch "\.html$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
   </FilesMatch>
+</IfModule>
+
+# ── כותרות אבטחה ──
+# הוגדרו בשרת ב-2026-12-14 בבדיקת האבטחה, אבל לא נכנסו לקובץ הזה,
+# ולכן כל פריסה מחקה אותן. מעכשיו הן חלק מהקובץ ונשארות.
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always unset X-Powered-By
+  Header unset X-Powered-By
 </IfModule>

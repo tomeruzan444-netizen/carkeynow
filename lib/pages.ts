@@ -527,13 +527,6 @@ const cityKodanPages: PageData[] = [
   cityKodanPage('רמת גן', 'קודן-לרכב-ברמת-גן'),
 ];
 
-// מודיעין 2 - duplicate page
-const kodanModiinTwo: PageData = {
-  ...cityKodanPage('מודיעין', 'קודן-לרכב-במודיעין-2'),
-  title: 'קודן לרכב במודיעין - שירות מקצועי | מפתח עכשיו',
-  metaDescription: 'קודן לרכב במודיעין מכבים רעות. הגעה מהירה, שקיפות מחירים, אחריות בכתב.',
-};
-
 // קודן מצפצף 2
 const kodanMetzaptzef: PageData = {
   slug: 'קודן-לרכב-מצפצף-2',
@@ -713,7 +706,6 @@ export const ALL_PAGES: PageData[] = [
   ...brandPages,
   ...cityKeyPages,
   ...cityKodanPages,
-  kodanModiinTwo,
   kodanMetzaptzef,
   ...cityLockoutPages,
   contactPage,

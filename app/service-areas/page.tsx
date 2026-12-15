@@ -11,41 +11,19 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://carkeynow.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/' },
 };
 
-// Auto-generated from WP_PAGES - any page with slug שכפול-מפתח-לרכב-ב* appears here automatically
-const KEY_CITIES = WP_PAGES
-  .filter(p => p.slug.startsWith('שכפול-מפתח-לרכב-ב'))
-  .map(p => ({
-    label: p.title.split(' - ')[0],
-    href: `/${p.slug}`,
-  }));
+// Auto-generated from WP_PAGES - every city page of each service appears here
+// automatically, so a new city page can never be left out of this hub.
+function citiesFor(prefix: string) {
+  return WP_PAGES
+    .filter(p => p.slug.startsWith(prefix))
+    .map(p => ({ label: p.title.split(/ [-|] |:/)[0].trim(), href: `/${p.slug}` }))
+    .sort((a, b) => a.label.localeCompare(b.label, 'he'));
+}
 
-const LOCKOUT_CITIES = [
-  { label: 'פורץ רכבים בתל אביב',     href: '/פורץ-רכבים-בתל-אביב' },
-  { label: 'פורץ רכבים בהרצליה',      href: '/פורץ-רכבים-בהרצליה' },
-  { label: 'פורץ רכבים בראשון לציון', href: '/פורץ-רכבים-בראשון-לציון' },
-  { label: 'פורץ רכבים ברחובות',      href: '/פורץ-רכבים-ברחובות' },
-  { label: 'פורץ רכבים בבאר שבע',     href: '/פורץ-רכבים-בבאר-שבע' },
-  { label: 'פורץ רכבים ברמת גן',      href: '/פורץ-רכבים-ברמת-גן' },
-  { label: 'פורץ רכבים בנתניה',       href: '/פורץ-רכבים-בנתניה' },
-  { label: 'פורץ רכבים בקריות',       href: '/פורץ-רכבים-בקריות' },
-  { label: 'פורץ רכבים בהוד השרון',   href: '/פורץ-רכבים-בהוד-השרון' },
-  { label: 'פורץ רכבים בגבעתיים',     href: '/פורץ-רכבים-בגבעתיים' },
-];
-
-const ALARM_CITIES = [
-  { label: 'קודן לרכב בתל אביב',   href: '/קודן-לרכב-בתל-אביב' },
-  { label: 'קודן לרכב בחיפה',      href: '/קודן-לרכב-בחיפה' },
-  { label: 'קודן לרכב בירושלים',   href: '/קודן-לרכב-בירושלים' },
-  { label: 'קודן לרכב בבאר שבע',   href: '/קודן-לרכב-בבאר-שבע' },
-  { label: 'קודן לרכב ברמת גן',    href: '/קודן-לרכב-ברמת-גן' },
-  { label: 'קודן לרכב במודיעין',   href: '/קודן-לרכב-במודיעין' },
-  { label: 'קודן לרכב בפתח תקווה', href: '/קודן-לרכב-בפתח-תקווה' },
-  { label: 'קודן לרכב בכפר סבא',   href: '/קודן-לרכב-בכפר-סבא' },
-  { label: 'קודן לרכב ברעננה',     href: '/קודן-לרכב-ברעננה' },
-  { label: 'קודן לרכב בחדרה',      href: '/קודן-לרכב-בחדרה' },
-  { label: 'קודן לרכב בגבעתיים',   href: '/קודן-לרכב-בגבעתיים' },
-  { label: 'קודן לרכב בבאר יעקב',  href: '/קודן-לרכב-בבאר-יעקב' },
-];
+const KEY_CITIES = citiesFor('שכפול-מפתח-לרכב-ב');
+const LOCKOUT_CITIES = citiesFor('פורץ-רכבים-ב');
+const ALARM_CITIES = citiesFor('קודן-לרכב-ב');
+const OTHER_CITY_SERVICES = [...citiesFor('מנעולן-רכב-ב'), ...citiesFor('סוויץ-לרכב-ב')];
 
 function CityGrid({ title, items }: { title: string; items: { label: string; href: string }[] }) {
   return (
@@ -88,6 +66,9 @@ export default function AreasPage() {
         <CityGrid title="שכפול מפתח לרכב לפי עיר" items={KEY_CITIES} />
         <CityGrid title="פורץ רכבים לפי עיר" items={LOCKOUT_CITIES} />
         <CityGrid title="קודן לרכב לפי עיר" items={ALARM_CITIES} />
+        {OTHER_CITY_SERVICES.length > 0 && (
+          <CityGrid title="שירותים נוספים לפי עיר" items={OTHER_CITY_SERVICES} />
+        )}
       </div>
 
       <div style={{ background: 'var(--primary)' }} className="text-white py-8 text-center">
