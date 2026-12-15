@@ -172,8 +172,10 @@ export default function HomePage() {
           <Icon name="wrench" className="w-6 h-6 shrink-0" style={{ color: 'var(--accent)' }} />
           השירותים שלנו
         </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {SERVICES_GRID.map((s) => (
+        {/* שורה ראשונה: שלושת השירותים הנפוצים. מתחתיה שאר השירותים בארבע עמודות */}
+        {[SERVICES_GRID.filter((s) => s.featured), SERVICES_GRID.filter((s) => !s.featured)].map((group, gi) => (
+        <div key={gi} className={`grid grid-cols-1 sm:grid-cols-2 gap-5 ${gi === 0 ? 'lg:grid-cols-3' : 'lg:grid-cols-4 mt-5'}`}>
+          {group.map((s) => (
             <Link key={s.href + s.title} href={s.href}
               className="card overflow-hidden group flex flex-col hover:shadow-xl transition-shadow"
               style={s.featured ? { outline: '2px solid var(--accent)', outlineOffset: '-2px' } : undefined}>
@@ -214,6 +216,7 @@ export default function HomePage() {
             </Link>
           ))}
         </div>
+        ))}
       </section>
 
       {/* ── Why us ── */}
