@@ -15,8 +15,14 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE.url}/` },
 };
 
+/* השירותים הנפוצים ביותר - מוצגים ראשונים ובולטים (בקשת תומר, 2026-12-15) */
+const FEATURED_SERVICES = [
+  { label: 'שכפול מפתח לרכב',    href: '/שכפול-מפתח-לרכב' },
+  { label: 'שחזור מפתח לרכב',    href: '/שחזור-מפתח-לרכב' },
+  { label: 'שחזור מפתח לאופנוע', href: '/שחזור-מפתח-לאופנוע' },
+];
+
 const HERO_SERVICES = [
-  { label: 'שכפול מפתחות לאופנוע', href: '/שחזור-מפתח-לאופנוע' },
   { label: 'סוגי מפתחות',          href: '/סוגי-מפתחות' },
   { label: 'התקנת קודנים לרכב',    href: '/התקנת-קודן-לרכב' },
   { label: 'אזורים',               href: '/אזורי-שירות' },
@@ -25,12 +31,13 @@ const HERO_SERVICES = [
 ];
 
 const SERVICES_GRID = [
+  { title: 'שכפול מפתח לרכב',   href: '/שכפול-מפתח-לרכב',   desc: 'מפתח נוסף לרכב, חיתוך וקידוד במקום שבו הרכב עומד', img: '/wp-images/שכפול-מפתח-קפיץ-לרכב.webp', featured: true },
+  { title: 'שחזור מפתח לרכב',   href: '/שחזור-מפתח-לרכב',   desc: 'שחזור מפתח גם ללא מפתח מקורי, 24/7',             img: '/wp-images/שכפול-מפתחות-לרכב-מפתח-עכשיו.webp', featured: true },
+  { title: 'שחזור מפתח לאופנוע', href: '/שחזור-מפתח-לאופנוע', desc: 'שחזור ושכפול מפתחות לאופנועים מכל הדגמים והיצרנים', img: '/wp-images/צוות-מפתח-עכשיו-צוות.webp', featured: true },
   { title: 'פורץ רכבים',        href: '/פורץ-רכבים',        desc: 'פתיחת רכב נעול ללא נזק, בחירום הגעה תוך 20 דקות',       img: '/wp-images/שכפול-מפתח-לרכב-מפתח-עכשיו.webp' },
-  { title: 'שחזור מפתח לרכב',   href: '/שחזור-מפתח-לרכב',   desc: 'שחזור ושכפול מפתחות לכל סוגי הרכבים',            img: '/wp-images/שכפול-מפתחות-לרכב-מפתח-עכשיו.webp' },
   { title: 'אבד מפתח לרכב',     href: '/אבד-מפתח-לרכב',     desc: 'פתרון מיידי ומקצועי לאובדן מפתח הרכב',           img: '/wp-images/מפתח-עכשיו.webp' },
   { title: 'התקנת קודנים לרכב', href: '/התקנת-קודן-לרכב',   desc: 'התקנה, תיקון וניתוק מערכות קודן לכל הרכבים',     img: '/wp-images/קודן-לרכב-תקול.webp' },
   { title: 'תיקון קודנים לרכב', href: '/תיקון-קודן-לרכב',   desc: 'אבחון ותיקון כל תקלות הקודן במהירות',            img: '/wp-images/קודן-לרכב-בלאי.webp' },
-  { title: 'שחזור מפתחות',       href: '/שחזור-מפתח-לרכב',   desc: 'שחזור מפתח גם ללא מפתח מקורי, 24/7',             img: '/wp-images/שכפול-מפתח-לרכב-מאזדה-מפתח-עכשיו.webp' },
 ];
 
 const STATS = [
@@ -108,6 +115,15 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 gap-8 items-start">
             {/* Hero text */}
             <div className="text-white">
+              <div className="flex flex-wrap gap-2 mb-3">
+                {FEATURED_SERVICES.map((s) => (
+                  <Link key={s.href} href={s.href}
+                    style={{ background: 'var(--accent)' }}
+                    className="text-sm font-bold px-4 py-1.5 rounded-full text-white shadow hover:opacity-90 transition">
+                    {s.label}
+                  </Link>
+                ))}
+              </div>
               <div className="flex flex-wrap gap-2 mb-4">
                 {HERO_SERVICES.map((s) => (
                   <Link key={s.href} href={s.href}
@@ -159,7 +175,8 @@ export default function HomePage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {SERVICES_GRID.map((s) => (
             <Link key={s.href + s.title} href={s.href}
-              className="card overflow-hidden group flex flex-col hover:shadow-xl transition-shadow">
+              className="card overflow-hidden group flex flex-col hover:shadow-xl transition-shadow"
+              style={s.featured ? { outline: '2px solid var(--accent)', outlineOffset: '-2px' } : undefined}>
               {/* Image */}
               <div className="relative h-44 overflow-hidden bg-gray-100">
                 <Image
@@ -175,6 +192,12 @@ export default function HomePage() {
               </div>
               {/* Text */}
               <div className="p-5 flex-1 flex flex-col">
+                {s.featured && (
+                  <span className="self-start text-[11px] font-bold px-2 py-0.5 rounded-full text-white mb-2"
+                    style={{ background: 'var(--accent)' }}>
+                    הכי מבוקש
+                  </span>
+                )}
                 <h3 className="font-bold text-base mb-1.5 group-hover:text-orange-500 transition"
                   style={{ color: 'var(--primary)' }}>
                   {s.title}
