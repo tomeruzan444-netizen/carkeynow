@@ -201,11 +201,11 @@ export default function Header() {
 
           <div className="flex-1" />
           <Link href="/אודות" onClick={close}
-            className="px-3 h-full flex items-center text-xs hover:bg-white/10 transition">
+            className="px-3 h-full hidden lg:flex items-center text-xs hover:bg-white/10 transition">
             אודות
           </Link>
           <Link href="/צרו-קשר" onClick={close}
-            className="px-3 h-full flex items-center text-xs font-semibold hover:bg-white/10 transition"
+            className="px-3 h-full hidden lg:flex items-center text-xs font-semibold hover:bg-white/10 transition"
             style={{ color: 'var(--accent)' }}>
             צרו קשר
           </Link>
