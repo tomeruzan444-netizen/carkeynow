@@ -5736,6 +5736,7 @@ export const MANUAL_PAGES: WpPage[] = [
 
 <h2>שלט, כרטיס או טלפון: מה מהם חסר לכם</h2>
 <p>לרכב של BYD יש עד שלושה סוגי מפתח, ולכן שכפול מפתח ל-BYD מתחיל אצלנו בשאלה מה בדיוק אבד. השלט החכם נשאר בכיס: הרכב מזהה אותו כשמתקרבים, נפתח ומתניע בלחיצה על כפתור. כרטיס ה-NFC דק כמו כרטיס אשראי, והוא פותח את הדלתות כשמצמידים אותו לנקודה מסומנת בצד הנהג. ב-Seal, לפי ספר הרכב, הנקודה נמצאת על מראת הצד. המפתח השלישי דיגיטלי, ואפליקציית BYD מוסיפה אותו לטלפון ולשעון.</p>
+<figure style="margin:22px auto;max-width:440px;"><img src="/wp-images/שלט-חכם-BYD.webp" alt="שלט חכם של BYD עם ארבעה כפתורים: נעילה, פתיחה, תא מטען וכפתור רביעי, ולוגו BYD בתחתית" width="800" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px;display:block;" /><figcaption style="font-size:14px;color:#4b5563;margin-top:8px;line-height:1.5;text-align:center;">שלט חכם של BYD. זה המפתח שאנחנו מקודדים ליד הרכב.</figcaption></figure>
 
 <figure style="margin:26px 0">
 <svg viewBox="0 0 400 444" role="img" direction="rtl" aria-labelledby="bydKeyT bydKeyD" style="width:100%;height:auto;max-width:470px;display:block;margin:0 auto">

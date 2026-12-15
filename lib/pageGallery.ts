@@ -81,6 +81,16 @@ const KODAN_FAULT: Shot = {
   src: P + 'קודן-לרכב-תקול.webp', w: 252, h: 214,
   desc: 'קודן לרכב בן ארבעה כפתורים מותקן ליד עמוד ההגה מתחת למתגי התאורה',
 };
+/* תמונות BYD (נמסרו 2026-12-15). מקורן לא ידוע, ולכן stock: הכותרת לא
+   טוענת שהן מעבודה שלנו. */
+const KODAN_BYD: Shot & { stock?: boolean } = {
+  src: P + 'קודן-לרכב-BYD.webp', w: 800, h: 600, stock: true,
+  desc: 'לוח מקשים של קודן עם לוגו BYD, מותקן מתחת ללוח המחוונים ליד מתג גובה הפנסים',
+};
+const BYD_FOB: Shot & { stock?: boolean } = {
+  src: P + 'שלט-חכם-BYD.webp', w: 800, h: 600, stock: true,
+  desc: 'שלט חכם של BYD עם ארבעה כפתורים ולוגו BYD, מונח על שולחן עץ',
+};
 
 /* סוויץ הצתה */
 const SW_KEY_IN: Shot = {
@@ -248,7 +258,16 @@ const NEUTRAL_FILL: Pair[] = [
   [CODED_FLIP, 'קידוד השלט מול מחשב הרכב מתבצע במקום, בלי גרירה למוסך'],
 ];
 
-const BRAND_GALLERY: Record<string, { name: string; own: Pair[] }> = {
+/* fill: השלמה ניטרלית משלו, ליצרן שאין לו מפתחות קפיץ (ברירת המחדל היא NEUTRAL_FILL) */
+const BRAND_GALLERY: Record<string, { name: string; own: Pair[]; fill?: 'smart' }> = {
+  'שכפול-מפתח-ל-BYD': {
+    name: 'BYD',
+    own: [
+      [BYD_FOB, 'שלט חכם של BYD עם ארבעה כפתורים, ובהם נעילה, פתיחה ותא מטען'],
+      [KODAN_BYD, 'קודן עם לוגו BYD, מותקן מתחת ללוח המחוונים ליד מתג גובה הפנסים'],
+    ],
+    fill: 'smart',
+  },
   'שכפול-מפתח-למאזדה': {
     name: 'מאזדה',
     own: [
@@ -396,6 +415,7 @@ const INDEX_RESERVE: Pair[] = [
 const KODAN_SET: Pair[] = [
   [KODAN_WORN, 'קודן עם ספרות שחוקות - הסימן המובהק לבלאי שגורם לתקלות זיהוי'],
   [KODAN_FAULT, 'קודן ארבע ספרות ליד עמוד ההגה, המיקום הנפוץ להתקנה'],
+  [KODAN_BYD, 'קודן עם מקשי ספרות, כוכבית וסולמית, מתחת ללוח המחוונים ליד מתג גובה הפנסים'],
 ];
 
 const SWITCH_SET: Pair[] = [
@@ -444,7 +464,6 @@ const NEUTRAL_BRAND: Record<string, { name: string; kind: 'flip' | 'smart' }> = 
   'שכפול-מפתח-ל-MG': { name: 'MG', kind: 'smart' },
   'שכפול-מפתח-לצרי': { name: "צ'רי", kind: 'smart' },
   'שכפול-מפתח-לאומודה': { name: 'אומודה', kind: 'smart' },
-  'שכפול-מפתח-ל-BYD': { name: 'BYD', kind: 'smart' },
   'שכפול-מפתח-לגילי': { name: "ג'ילי", kind: 'smart' },
   'שכפול-מפתח-לסקייוול': { name: 'סקייוול', kind: 'smart' },
 };
@@ -522,14 +541,16 @@ export function getGallery(slug: string, used?: ReadonlySet<string>): Gallery | 
   if (brand) {
     const own = pick(brand.own, [], brand.own.length, used);
     if (own.length === 0) return null;
-    const kw = `שכפול מפתח ל${brand.name}`;
+    /* שם בלטינית מקבל מקף אחרי ל: "ל-BYD", כמו בסלאג */
+    const toName = /^[A-Za-z]/.test(brand.name) ? `-${brand.name}` : brand.name;
+    const kw = `שכפול מפתח ל${toName}`;
     const hasStock = own.some(([s]) => (s as { stock?: boolean }).stock);
     return gallery(
-      hasStock ? `מפתחות ושלטים ל${brand.name}` : `מפתחות ושלטים ל${brand.name} שעברו דרכנו`,
+      hasStock ? `מפתחות ושלטים ל${toName}` : `מפתחות ושלטים ל${toName} שעברו דרכנו`,
       hasStock
         ? `סוגי המפתחות של ${brand.name} שאנחנו משכפלים ומקודדים ליד הרכב`
-        : `כל התמונות מעבודות שכפול מפתח ל${brand.name} וקידוד שלטים בשטח`,
-      pick(own, NEUTRAL_FILL, Math.max(3, own.length), used), kw,
+        : `כל התמונות מעבודות שכפול מפתח ל${toName} וקידוד שלטים בשטח`,
+      pick(own, brand.fill === 'smart' ? NEUTRAL_SMART : NEUTRAL_FILL, Math.max(3, own.length), used), kw,
     );
   }
 
@@ -548,8 +569,8 @@ export function getGallery(slug: string, used?: ReadonlySet<string>): Gallery | 
       : KODAN_KW[slug] || 'קודן לרכב';
     return gallery(
       isCity ? `כך נראה ${kw} במציאות` : 'כך נראה קודן לרכב במציאות',
-      'שתי מערכות קודן שטיפלנו בהן, כולל מיקום ההתקנה וסימני הבלאי',
-      pick(KODAN_SET, [], 2, used), kw,
+      'שלוש מערכות קודן: מיקומי התקנה שונים, וגם סימני בלאי',
+      pick(KODAN_SET, [], 3, used), kw,
     );
   }
 
