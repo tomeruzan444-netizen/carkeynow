@@ -33,6 +33,7 @@ const BRANDS: Brand[] = [
   { name: "דאצ'יה",   logo: '/wp-images/לוגו-דאציה.webp',    href: '/שכפול-מפתח-לדאציה' },
   { name: 'סיאט',     logo: '/wp-images/לוגו-סיאט.webp',     href: '/שכפול-מפתח-לסיאט' },
   { name: 'אומודה',   logo: '/wp-images/לוגו-אומודה.webp',   href: '/שכפול-מפתח-לאומודה' },
+  { name: 'BYD',      logo: '/wp-images/לוגו-BYD.webp',      href: '/שכפול-מפתח-ל-BYD' },
 ];
 
 export default function BrandSlider({ inline = false }: { inline?: boolean }) {
