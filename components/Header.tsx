@@ -15,12 +15,17 @@ const NAV_CONFIG = [
   { key: 'brands'   as DropKey, label: 'סוגי מפתחות', items: NAV_BRANDS   },
 ];
 
+// Most common services - shown first and highlighted, on desktop and mobile
+const FEATURED_LINKS = [
+  { label: 'שכפול מפתח לרכב',    href: '/שכפול-מפתח-לרכב' },
+  { label: 'שחזור מפתח לרכב',    href: '/שחזור-מפתח-לרכב' },
+  { label: 'שחזור מפתח לאופנוע', href: '/שחזור-מפתח-לאופנוע' },
+];
+
 // Quick links - direct pages, including the blog
 const QUICK_LINKS = [
-  { label: 'ראשי',                 href: '/' },
   { label: 'פורץ רכבים',           href: '/פורץ-רכבים' },
   { label: 'התקנת קודנים לרכב',    href: '/התקנת-קודן-לרכב' },
-  { label: 'שכפול מפתחות לאופנוע', href: '/שחזור-מפתח-לאופנוע' },
   { label: 'הבלוג',                href: '/בלוג' },
 ];
 
@@ -108,10 +113,24 @@ export default function Header() {
       {/* ── Nav bar ── */}
       <nav ref={navRef} className="hidden sm:block bg-gray-900 text-white text-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center h-10">
-          {/* Quick direct links */}
+          <Link href="/" onClick={close}
+            className="px-3 h-full flex items-center text-xs font-medium hover:bg-white/10 transition whitespace-nowrap">
+            ראשי
+          </Link>
+
+          {/* Most common services - highlighted */}
+          {FEATURED_LINKS.map((l) => (
+            <Link key={l.href} href={l.href} onClick={close}
+              className="px-3 h-full flex items-center text-xs font-bold hover:bg-white/10 transition whitespace-nowrap"
+              style={{ color: 'var(--accent)' }}>
+              {l.label}
+            </Link>
+          ))}
+
+          {/* Quick direct links - hidden on narrow screens, still reachable from the dropdowns */}
           {QUICK_LINKS.map((l) => (
             <Link key={l.href} href={l.href} onClick={close}
-              className="px-3 h-full flex items-center text-xs font-medium hover:bg-white/10 transition whitespace-nowrap">
+              className="px-3 h-full hidden xl:flex items-center text-xs font-medium hover:bg-white/10 transition whitespace-nowrap">
               {l.label}
             </Link>
           ))}
@@ -197,9 +216,20 @@ export default function Header() {
       {mobileOpen && (
         <div className="sm:hidden bg-gray-900 text-white max-h-[78vh] overflow-y-auto">
           <div className="p-4 space-y-2">
+            {/* Most common services - highlighted */}
+            <div className="space-y-1">
+              {FEATURED_LINKS.map((l) => (
+                <Link key={l.href} href={l.href} onClick={() => setMobileOpen(false)}
+                  className="block text-sm font-bold py-2.5 px-3 rounded transition hover:opacity-90"
+                  style={{ background: 'var(--accent)' }}>
+                  {l.label}
+                </Link>
+              ))}
+            </div>
+
             {/* Quick links */}
             <div className="grid grid-cols-2 gap-1 pb-2 border-b border-white/10">
-              {QUICK_LINKS.map((l) => (
+              {[{ label: 'ראשי', href: '/' }, ...QUICK_LINKS].map((l) => (
                 <Link key={l.href} href={l.href} onClick={() => setMobileOpen(false)}
                   className="text-xs py-2 px-3 rounded bg-white/5 hover:bg-white/15 transition">
                   {l.label}
