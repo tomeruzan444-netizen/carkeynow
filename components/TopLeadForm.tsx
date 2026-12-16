@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { SITE } from '@/lib/siteData';
+import { trackLeadSubmit } from '@/lib/gtm';
 
 /* טופס לידים קצר שמופיע ישר מתחת לכותרת H1, בתוך הפס הכחול בראש העמוד.
    ארבעה שדות: שם, טלפון, עיר ואיך אפשר לעזור. נשלח לאותו form-handler.php
@@ -36,6 +37,7 @@ export default function TopLeadForm() {
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.success) {
         setStatus('success');
+        trackLeadSubmit();
       } else {
         setError(data.error || 'שגיאה בשליחה - נסו שוב או התקשרו ישירות.');
         setStatus('error');

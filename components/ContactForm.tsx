@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { SITE } from '@/lib/siteData';
+import { trackLeadSubmit } from '@/lib/gtm';
 
 interface Props {
   heading?: string;
@@ -36,6 +37,7 @@ export default function ContactForm({ heading = 'הזמן מנעולן רכב', 
 
       if (res.ok && data.success) {
         setStatus('success');
+        trackLeadSubmit();
       } else {
         setError(data.error || 'שגיאה בשליחה - נסו שוב או התקשרו ישירות.');
         setStatus('error');

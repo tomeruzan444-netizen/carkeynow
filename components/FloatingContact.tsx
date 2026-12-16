@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { SITE } from '@/lib/siteData';
+import { trackLeadSubmit } from '@/lib/gtm';
 
 type Status = 'idle' | 'loading' | 'success' | 'error';
 
@@ -24,7 +25,9 @@ export default function FloatingContact() {
       body.append('page', typeof window === 'undefined' ? '' : decodeURIComponent(window.location.pathname));
       const res = await fetch('/form-handler.php', { method: 'POST', body });
       const data = await res.json().catch(() => ({}));
-      setStatus(res.ok && data.success ? 'success' : 'error');
+      const ok = res.ok && data.success;
+      setStatus(ok ? 'success' : 'error');
+      if (ok) trackLeadSubmit();
     } catch {
       setStatus('error');
     }
