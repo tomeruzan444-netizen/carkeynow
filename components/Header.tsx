@@ -6,6 +6,8 @@ import { useState, useRef, useEffect } from 'react';
 import { SITE, NAV_SERVICES, NAV_CITIES, NAV_BRANDS } from '@/lib/siteData';
 import GoogleRatingBadge from './GoogleRating';
 
+const HE_MONTHS = ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'];
+
 type DropKey = 'services' | 'cities' | 'brands' | null;
 
 // Main nav items - each has a dropdown
@@ -107,7 +109,7 @@ export default function Header() {
         <span className="w-px h-3 bg-gray-300" />
         <span>הגעה עד <strong>40 דקות</strong></span>
         <span className="w-px h-3 bg-gray-300" />
-        <span>מעודכן לחודש יוני <strong>2026</strong></span>
+        <span suppressHydrationWarning>מעודכן לחודש {HE_MONTHS[new Date().getMonth()]} <strong suppressHydrationWarning>{new Date().getFullYear()}</strong></span>
       </div>
 
       {/* ── Nav bar ── */}

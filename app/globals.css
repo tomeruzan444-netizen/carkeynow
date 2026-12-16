@@ -359,7 +359,6 @@ html { scroll-behavior: smooth; }
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
-.gr-text--empty { color: #9ca3af; font-style: italic; }
 .gr-more {
   align-self: flex-start;
   margin-top: auto;

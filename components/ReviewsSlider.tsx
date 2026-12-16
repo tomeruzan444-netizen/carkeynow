@@ -76,7 +76,7 @@ function ReviewCard({ r }: { r: Review }) {
 
       {r.tag && <span className="gr-tag">{r.tag}</span>}
 
-      {r.text ? (
+      {r.text && (
         <>
           <p ref={textRef} className={`gr-text${open ? '' : ' gr-text--clamp'}`}>{r.text}</p>
           {(long || open) && (
@@ -85,8 +85,6 @@ function ReviewCard({ r }: { r: Review }) {
             </button>
           )}
         </>
-      ) : (
-        <p className="gr-text gr-text--empty">דירוג 5 כוכבים, בלי טקסט.</p>
       )}
     </article>
   );

@@ -97,21 +97,6 @@ export default function Footer() {
                   <Link href={a.href} className="hover:text-white transition">{a.label}</Link>
                 </li>
               ))}
-              <li className="pt-1">
-                <Link href="/אודות" className="hover:text-white transition">אודות</Link>
-              </li>
-              <li>
-                <Link href="/צרו-קשר" className="hover:text-white transition">יצירת קשר</Link>
-              </li>
-              <li>
-                <Link href="/תנאי-שימוש" className="hover:text-white transition">תנאי השימוש</Link>
-              </li>
-              <li>
-                <Link href="/מדיניות-פרטיות" className="hover:text-white transition">מדיניות הפרטיות</Link>
-              </li>
-              <li>
-                <Link href="/הצהרת-נגישות" className="hover:text-white transition">הצהרת נגישות</Link>
-              </li>
             </ul>
           </div>
 
