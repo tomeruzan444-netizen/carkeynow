@@ -569,3 +569,6 @@ html { scroll-behavior: smooth; }
 }
 /* כל השדות בטופס מימין לשמאל, גם שדה הטלפון שהדפדפן מציג כברירת מחדל משמאל לימין */
 .top-lead-form input { direction: rtl; text-align: right; }
+/* טופס בגוף העמוד, בצד ובחלון הצף: שדות מימין לשמאל, כולל טלפון */
+.card form input[type="tel"], .card form input[type="text"], .card form textarea,
+form input[type="tel"][dir="rtl"] { direction: rtl; text-align: right; }

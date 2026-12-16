@@ -93,7 +93,7 @@ export default function ContactForm({ heading = 'הזמן מנעולן רכב', 
         <div className={compact ? 'space-y-3' : 'grid grid-cols-2 gap-3'}>
           <div>
             <label className="block text-xs font-semibold text-gray-600 mb-1">שם מלא *</label>
-            <input
+            <input dir="rtl"
               type="text" required value={form.name}
               onChange={e => set('name', e.target.value)}
               placeholder="ישראל ישראלי"
@@ -105,7 +105,7 @@ export default function ContactForm({ heading = 'הזמן מנעולן רכב', 
           </div>
           <div>
             <label className="block text-xs font-semibold text-gray-600 mb-1">טלפון נייד *</label>
-            <input
+            <input dir="rtl"
               type="tel" required value={form.phone}
               onChange={e => set('phone', e.target.value)}
               placeholder="050-0000000"
@@ -120,7 +120,7 @@ export default function ContactForm({ heading = 'הזמן מנעולן רכב', 
         {/* City */}
         <div>
           <label className="block text-xs font-semibold text-gray-600 mb-1">עיר / אזור *</label>
-          <input
+          <input dir="rtl"
             type="text" required value={form.city}
             onChange={e => set('city', e.target.value)}
             placeholder="תל אביב, חיפה, ירושלים..."
@@ -134,7 +134,7 @@ export default function ContactForm({ heading = 'הזמן מנעולן רכב', 
         {/* How can we help - free text */}
         <div>
           <label className="block text-xs font-semibold text-gray-600 mb-1">איך אפשר לעזור?</label>
-          <textarea
+          <textarea dir="rtl"
             value={form.message}
             onChange={e => set('message', e.target.value)}
             rows={compact ? 2 : 3}

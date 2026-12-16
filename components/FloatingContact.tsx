@@ -141,7 +141,7 @@ export default function FloatingContact() {
                 <div className="grid grid-cols-2 gap-3">
                   <div>
                     <label className="block text-xs font-semibold text-gray-600 mb-1">שם *</label>
-                    <input type="text" required value={form.name}
+                    <input dir="rtl" type="text" required value={form.name}
                       onChange={e => set('name', e.target.value)}
                       placeholder="שם מלא"
                       className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2"
@@ -149,7 +149,7 @@ export default function FloatingContact() {
                   </div>
                   <div>
                     <label className="block text-xs font-semibold text-gray-600 mb-1">טלפון *</label>
-                    <input type="tel" required value={form.phone}
+                    <input dir="rtl" type="tel" required value={form.phone}
                       onChange={e => set('phone', e.target.value)}
                       placeholder="050-0000000"
                       className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2"
@@ -159,7 +159,7 @@ export default function FloatingContact() {
 
                 <div>
                   <label className="block text-xs font-semibold text-gray-600 mb-1">עיר / אזור</label>
-                  <input type="text" value={form.city}
+                  <input dir="rtl" type="text" value={form.city}
                     onChange={e => set('city', e.target.value)}
                     placeholder="תל אביב, חיפה, ירושלים..."
                     className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2"
@@ -168,7 +168,7 @@ export default function FloatingContact() {
 
                 <div>
                   <label className="block text-xs font-semibold text-gray-600 mb-1">איך אפשר לעזור?</label>
-                  <textarea value={form.message} onChange={e => set('message', e.target.value)}
+                  <textarea dir="rtl" value={form.message} onChange={e => set('message', e.target.value)}
                     rows={3}
                     placeholder="ספרו לנו במילים שלכם - סוג הרכב, מה קרה ואיפה אתם"
                     className="w-full border rounded-lg px-3 py-2 text-sm leading-relaxed resize-y focus:outline-none focus:ring-2"
