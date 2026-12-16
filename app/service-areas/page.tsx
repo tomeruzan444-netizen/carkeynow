@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import TopLeadForm from '@/components/TopLeadForm';
 import Link from 'next/link';
 import { SITE } from '@/lib/siteData';
 import PhotoSlider from '@/components/PhotoSlider';
@@ -58,6 +59,7 @@ export default function AreasPage() {
           <p className="text-sm opacity-80 mt-2">
             אנחנו מגיעים לכל מקום בארץ - שכפול מפתחות, פורץ רכבים, קודן ועוד
           </p>
+          <TopLeadForm />
         </div>
       </div>
 

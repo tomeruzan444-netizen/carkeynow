@@ -53,6 +53,7 @@ $forms = [
     'page-form'      => 'טופס בגוף העמוד',
     'sidebar-form'   => 'טופס בסייד-בר',
     'floating-form'  => 'טופס צף (השאירו פרטים)',
+    'top-form'       => 'טופס מתחת לכותרת',
 ];
 $source_label = $forms[$source] ?? ($source !== '' ? $source : 'לא ידוע');
 

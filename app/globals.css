@@ -560,3 +560,10 @@ html { scroll-behavior: smooth; }
 .g-badge__count { font-size: 11px; color: #5f6368; }
 @media (max-width: 380px) { .g-badge--compact { padding: 0 7px; gap: 3px; } .g-badge--compact .g-badge__star { display: none; } }
 @media (max-width: 345px) { .g-badge--compact .g-badge__count { display: none; } }
+
+/* טופס הלידים שמתחת ל-H1: מסגרת כתומה כדי שיבלוט על הרקע הכחול */
+.top-lead-form {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid var(--accent);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}

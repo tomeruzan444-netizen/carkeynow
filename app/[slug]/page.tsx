@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { WP_PAGES, getWpPageBySlug } from '@/lib/wp-pages';
 import ContactForm from '@/components/ContactForm';
+import TopLeadForm from '@/components/TopLeadForm';
 import WpContent from '@/components/WpContent';
 import FaqAccordion from '@/components/FaqAccordion';
 import Sidebar, { detectGroup } from '@/components/Sidebar';
@@ -320,6 +321,9 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
           >
             {displayTitle}
           </h1>
+
+          {/* טופס לידים קצר ישר אחרי ה-H1. בעמוד צרו קשר יש כבר טופס מלא מיד מתחת */}
+          {!isContactPage && <TopLeadForm />}
         </div>
       </div>
 

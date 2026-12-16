@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import TopLeadForm from '@/components/TopLeadForm';
 import Link from 'next/link';
 import { SITE } from '@/lib/siteData';
 import PhotoSlider from '@/components/PhotoSlider';
@@ -100,6 +101,7 @@ export default function KeyTypesPage() {
           </nav>
           <h1 className="text-2xl md:text-3xl font-bold mb-2">כל הדגמים לכל הרכבים</h1>
           <p className="text-sm opacity-80">ציוד ממוחשב מתקדם לכל סוגי המפתחות. הגעה עד אליכם 24/7.</p>
+          <TopLeadForm />
         </div>
       </div>
 

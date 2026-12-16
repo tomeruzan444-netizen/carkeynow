@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import TopLeadForm from '@/components/TopLeadForm';
 import Link from 'next/link';
 import { SITE } from '@/lib/siteData';
 import PhotoSlider from '@/components/PhotoSlider';
@@ -42,6 +43,7 @@ export default function ServicesPage() {
           </nav>
           <h1 className="text-2xl md:text-3xl font-bold mb-2">כל שירותי מנעולן הרכב</h1>
           <p className="text-sm opacity-80">הגעה עד אליכם 24/7 בכל הארץ. ציוד ממוחשב לכל הדגמים.</p>
+          <TopLeadForm />
         </div>
       </div>
 
