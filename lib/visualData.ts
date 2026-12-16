@@ -38,7 +38,7 @@ export const keyTypes: FeatCard[] = [
 export const keyStats: Stat[] = [
   { value: '10+',   label: 'שנות ניסיון', sub: 'מאות לקוחות מרוצים' },
   { value: '24/7',  label: 'זמינות', sub: 'כולל שבתות וחגים' },
-  { value: 'עד 40 דק׳', label: 'זמן הגעה', sub: 'בחירום עד 20 דק׳' },
+  { value: 'עד 40 דק׳', label: 'זמן הגעה', sub: 'חירום בעדיפות ראשונה' },
   { value: 'חצי שנה', label: 'אחריות', sub: 'בכתב על כל עבודה' },
 ];
 
