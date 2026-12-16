@@ -1309,6 +1309,7 @@ export function getVisualSections(slug: string): VisualSection[] {
   // והנתונים בגוף העמוד, ולכן בלי הבלוקים הכלליים של עמודי הפורץ.
   if (slug === 'פורץ-רכבים-בהוד-השרון') return [];
   if (slug === 'פורץ-רכבים-בגבעתיים') return [];
+  if (slug === 'פורץ-רכבים-בכפר-סבא') return [];
 
   // Lockout by city
   if (slug.startsWith('פורץ-רכבים-ב')) {
