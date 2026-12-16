@@ -567,3 +567,5 @@ html { scroll-behavior: smooth; }
   border: 2px solid var(--accent);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
 }
+/* כל השדות בטופס מימין לשמאל, גם שדה הטלפון שהדפדפן מציג כברירת מחדל משמאל לימין */
+.top-lead-form input { direction: rtl; text-align: right; }

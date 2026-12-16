@@ -11,7 +11,7 @@ import { SITE } from '@/lib/siteData';
 type Status = 'idle' | 'loading' | 'success' | 'error';
 
 const inputClass =
-  'w-full rounded-lg px-3 py-2.5 text-sm text-gray-900 bg-white border border-transparent ' +
+  'w-full rounded-lg px-3 py-2.5 text-sm text-right text-gray-900 bg-white border border-transparent ' +
   'placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--accent)]';
 
 export default function TopLeadForm() {
@@ -65,13 +65,13 @@ export default function TopLeadForm() {
         השאירו פרטים ומנעולן יחזור אליכם תוך דקות
       </p>
       <div className="grid grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_1.6fr_auto] gap-2">
-        <input type="text" required value={form.name} onChange={e => set('name', e.target.value)}
+        <input dir="rtl" type="text" required value={form.name} onChange={e => set('name', e.target.value)}
           placeholder="שם *" aria-label="שם" autoComplete="name" className={inputClass} />
-        <input type="tel" required value={form.phone} onChange={e => set('phone', e.target.value)}
+        <input dir="rtl" type="tel" required value={form.phone} onChange={e => set('phone', e.target.value)}
           placeholder="טלפון *" aria-label="טלפון" autoComplete="tel" inputMode="tel" className={inputClass} />
-        <input type="text" value={form.city} onChange={e => set('city', e.target.value)}
+        <input dir="rtl" type="text" value={form.city} onChange={e => set('city', e.target.value)}
           placeholder="עיר" aria-label="עיר" autoComplete="address-level2" className={inputClass} />
-        <input type="text" value={form.message} onChange={e => set('message', e.target.value)}
+        <input dir="rtl" type="text" value={form.message} onChange={e => set('message', e.target.value)}
           placeholder="איך אפשר לעזור?" aria-label="איך אפשר לעזור" className={inputClass} />
         <button type="submit" disabled={status === 'loading'}
           className="col-span-2 lg:col-span-1 rounded-lg px-6 py-2.5 font-bold text-white text-sm whitespace-nowrap transition hover:opacity-90"
