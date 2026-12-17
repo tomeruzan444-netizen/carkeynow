@@ -165,6 +165,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <Footer />
         <FloatingContact />
 
+        {/* תפריט נגישות - קוד עצמאי מ-public/a11y-widget.js, בלי שירות חיצוני */}
+        <Script src="/a11y-widget.js" data-statement="/הצהרת-נגישות/" strategy="afterInteractive" />
+
         {/* LeadRadar tracker - נטען בכל עמודי האתר */}
         <Script
           src="https://zflsdipkqpivtbydexoa.supabase.co/storage/v1/object/public/leadradar/tracker.js"
