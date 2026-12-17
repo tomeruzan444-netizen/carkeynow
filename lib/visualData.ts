@@ -1159,6 +1159,7 @@ export function getVisualSections(slug: string): VisualSection[] {
 
   // שכפול מפתח לאופנוע: לפני הענף הגנרי של היצרנים, שתופס כל סלאג שמתחיל ב'שכפול-מפתח-ל'
   if (slug === 'שכפול-מפתח-לאופנוע') return [];
+  if (slug === 'קורס-מנעולן-רכב') return [];
 
   // Brand pages (generic)
   if (slug.startsWith('שכפול-מפתח-ל') && !slug.startsWith('שכפול-מפתח-לרכב')) {

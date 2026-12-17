@@ -107,6 +107,7 @@ export const NAV_SERVICES = [
 export const FOOTER_LINKS = [
   { label: 'אודות',             href: '/אודות' },
   { label: 'הבלוג',             href: '/בלוג' },
+  { label: 'קורס מנעולן רכב',   href: '/קורס-מנעולן-רכב' },
   { label: 'צרו קשר',          href: '/צרו-קשר' },
   { label: 'מדיניות פרטיות',   href: '/מדיניות-פרטיות' },
   { label: 'תנאי שימוש',       href: '/תנאי-שימוש' },
