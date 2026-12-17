@@ -166,7 +166,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <FloatingContact />
 
         {/* תפריט נגישות - קוד עצמאי מ-public/a11y-widget.js, בלי שירות חיצוני */}
-        <Script src="/a11y-widget.js" data-statement="/הצהרת-נגישות/" strategy="afterInteractive" />
+        <Script src="/a11y-widget.js?v=2" data-theme="carkeynow" data-statement="/הצהרת-נגישות/" strategy="afterInteractive" />
 
         {/* LeadRadar tracker - נטען בכל עמודי האתר */}
         <Script
