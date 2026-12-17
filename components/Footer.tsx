@@ -165,6 +165,10 @@ export default function Footer() {
       {/* Credit: אחסון ותחזוקה */}
       <div style={{ background: '#0a0f1a', borderTop: '1px solid #1f2937' }} className="py-4">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p className="text-center text-sm text-gray-500 mb-2">
+            מנעולנים חדשים מוזמנים{' '}
+            <Link href="/קורס-מנעולן-רכב/" className="font-semibold text-gray-400 underline transition hover:text-white">לקורס מנעולנות הרכב של מפתח עכשיו</Link>
+          </p>
           <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-sm text-gray-500">
             <span>האתר מאוחסן ומתוחזק באהבה על ידי</span>
             <a
