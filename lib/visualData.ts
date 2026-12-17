@@ -1157,6 +1157,9 @@ export function getVisualSections(slug: string): VisualSection[] {
   // שכפול מפתח ל-BYD: עמוד לפי כללי העמודים החדשים, האינפוגרפיקה בגוף העמוד
   if (slug === 'שכפול-מפתח-ל-BYD') return [];
 
+  // שכפול מפתח לאופנוע: לפני הענף הגנרי של היצרנים, שתופס כל סלאג שמתחיל ב'שכפול-מפתח-ל'
+  if (slug === 'שכפול-מפתח-לאופנוע') return [];
+
   // Brand pages (generic)
   if (slug.startsWith('שכפול-מפתח-ל') && !slug.startsWith('שכפול-מפתח-לרכב')) {
     return [
@@ -1339,7 +1342,6 @@ export function getVisualSections(slug: string): VisualSection[] {
   }
 
   // Motorcycle
-  if (slug === 'שכפול-מפתח-לאופנוע') return [];
   if (slug === 'שחזור-מפתח-לאופנוע' || slug === 'פריצת-כיסא-אופנוע') {
     return [
       { type: 'features', heading: 'שירותי אופנוע שאנחנו מציעים', data: { cards: motoFeatures, cols: 2 } },

@@ -223,7 +223,7 @@ function getBlocks(slug: string): Block[] {
   }
 
   // Brand pages (שכפול מפתח לדגם)
-  if (slug.startsWith('שכפול-מפתח-ל') && !slug.startsWith('שכפול-מפתח-לרכב')) {
+  if (slug.startsWith('שכפול-מפתח-ל') && !slug.startsWith('שכפול-מפתח-לרכב') && slug !== 'שכפול-מפתח-לאופנוע') {
     return [
       { title: 'שכפול מפתח לדגמים נוספים', items: BRANDS.filter(b => b.href !== `/${slug}`) },
       { title: 'שכפול מפתח לפי עיר', items: CITIES_KEY.slice(0, 10) },
