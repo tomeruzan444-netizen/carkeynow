@@ -7,6 +7,7 @@ import TopLeadForm from '@/components/TopLeadForm';
 import WpContent from '@/components/WpContent';
 import FaqAccordion from '@/components/FaqAccordion';
 import Sidebar, { detectGroup } from '@/components/Sidebar';
+import CourseFitQuiz from '@/components/CourseFitQuiz';
 import BrandSlider from '@/components/BrandSlider';
 import PhotoSlider from '@/components/PhotoSlider';
 import { getGallery } from '@/lib/pageGallery';
@@ -182,6 +183,9 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
   const hasSplit = splitIdx !== -1;
   const leadHtml = hasSplit ? articleHtml.slice(0, splitIdx + 4) : '';
   const restHtml = hasSplit ? articleHtml.slice(splitIdx + 4) : articleHtml;
+  // מבחן התאמה לקורס: רכיב אינטראקטיבי שמוצב במקום הסמן בתוכן (רק בעמודים שבהם הוא מופיע)
+  const QUIZ_MARK = '<!--course-fit-quiz-->';
+  const quizIdx = hasSplit ? -1 : articleHtml.indexOf(QUIZ_MARK);
 
   return (
     <>
@@ -380,6 +384,12 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
                     {isCityCarKeyPage && <BrandSlider inline />}
                     {gallery && !galleryAfterArticle && <PhotoSlider gallery={gallery} />}
                     <WpContent html={restHtml} />
+                  </>
+                ) : quizIdx !== -1 ? (
+                  <>
+                    <WpContent html={articleHtml.slice(0, quizIdx)} />
+                    <CourseFitQuiz />
+                    <WpContent html={articleHtml.slice(quizIdx + QUIZ_MARK.length)} />
                   </>
                 ) : (
                   <WpContent html={articleHtml} />

@@ -5846,6 +5846,32 @@ export const MANUAL_PAGES: WpPage[] = [
 <p>שחזור הוא העבודה הקשה יותר. אין מפתח להעתיק ממנו, ולכן קוראים את המנעול כדי לחתוך להב, ונכנסים ליחידת האימוביליזר בלי מפתח רשום. לומדים מתי עושים את זה ליד הרכב, מתי עדיף לפרק יחידה, ואיך מסבירים ללקוח מראש למה העבודה ארוכה ויקרה יותר משכפול.</p>
 <h3>קידוד שלטים</h3>
 <p>שלט ושבב הם שתי מערכות נפרדות, גם כשהם יושבים באותו מפתח. השלט פותח ונועל, השבב מאפשר להתניע. מי שלא מבין את זה מקודד שלט, רואה שהדלתות נפתחות, ומשאיר לקוח עם רכב שלא מניע. בקורס מתרגלים קידוד של שלטים רגילים ושל שלטי Keyless, וגם את התקלה הנפוצה של שלט שאיבד קידוד אחרי החלפת סוללה.</p>
+<figure style="margin:24px 0">
+<svg viewBox="0 0 400 292" role="img" direction="rtl" aria-labelledby="crsKT crsKD" style="width:100%;height:auto;max-width:470px;display:block;margin:0 auto">
+<title id="crsKT">מפתח אחד, שתי מערכות: השלט והשבב</title>
+<desc id="crsKD">בתוך מפתח רכב יש שתי מערכות נפרדות. כפתורי השלט מדברים עם יחידת הנעילות של הרכב, ופותחים ונועלים את הדלתות. השבב בראש המפתח מדבר עם האימוביליזר, שמאשר להניע. כשמקודדים רק את השלט, הדלתות נפתחות והרכב לא מניע.</desc>
+<defs><marker id="crsAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#55607a"/></marker></defs>
+<rect x="8" y="8" width="384" height="44" rx="12" fill="#15213b"/>
+<text x="200" y="36" text-anchor="middle" font-size="14.5" font-weight="700" fill="#f4a25c">מפתח אחד, שתי מערכות</text>
+<rect x="232" y="68" width="160" height="62" rx="12" fill="#1e4a72"/>
+<text x="312" y="95" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">כפתורי השלט</text>
+<text x="312" y="115" text-anchor="middle" font-size="11.5" fill="#f4d6b8">שידור רדיו ברולינג קוד</text>
+<rect x="8" y="68" width="160" height="62" rx="12" fill="#f4f6fa" stroke="#c9d2e0"/>
+<text x="88" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#15213b">יחידת הנעילות</text>
+<text x="88" y="115" text-anchor="middle" font-size="11.5" fill="#55607a">פותחת ונועלת דלתות</text>
+<line x1="230" y1="99" x2="172" y2="99" stroke="#55607a" stroke-width="2.5" marker-end="url(#crsAr)"/>
+<rect x="232" y="146" width="160" height="62" rx="12" fill="#1e4a72"/>
+<text x="312" y="173" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">השבב בראש המפתח</text>
+<text x="312" y="193" text-anchor="middle" font-size="11.5" fill="#f4d6b8">טרנספונדר, בלי סוללה</text>
+<rect x="8" y="146" width="160" height="62" rx="12" fill="#f4f6fa" stroke="#c9d2e0"/>
+<text x="88" y="173" text-anchor="middle" font-size="13" font-weight="700" fill="#15213b">האימוביליזר</text>
+<text x="88" y="193" text-anchor="middle" font-size="11.5" fill="#55607a">מאשר להניע את המנוע</text>
+<line x1="230" y1="177" x2="172" y2="177" stroke="#55607a" stroke-width="2.5" marker-end="url(#crsAr)"/>
+<rect x="8" y="224" width="384" height="58" rx="12" fill="#fff4e8" stroke="#e8751a"/>
+<text x="200" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#c96010">קודד רק השלט?</text>
+<text x="200" y="268" text-anchor="middle" font-size="12" fill="#15213b">הדלתות נפתחות, והרכב לא מניע</text>
+</svg>
+</figure>
 <h3>פריצת רכבים בלי נזק</h3>
 <p>פותחים רכב נעול דרך הדלת: כרית אוויר פותחת מרווח קטן בפינת דלת הנהג, ומוט ארוך עובר דרכו ומגיע לכפתור או לידית. לומדים את הזווית, את הלחץ שהכרית יכולה להפעיל בלי לעקם מסגרת, ואת הרכבים שבהם הידית הפנימית מנותקת כשהרכב ננעל מבחוץ. השיעור הזה כולל גם את הנוהל לפני הפתיחה, שמופיע בהמשך העמוד.</p>
 <h3>ניתוק קודן בסיסי</h3>
@@ -5862,9 +5888,33 @@ export const MANUAL_PAGES: WpPage[] = [
 <tr><td style="padding:10px;border:1px solid #ddd;">ניתוק קודן מרכב פרטי</td><td style="padding:10px;border:1px solid #ddd;">450-1,000 ₪</td></tr>
 </tbody></table>
 <p>הטבלה מראה מה הלקוח משלם, לא כמה מנעולן מרוויח. מהמחיר יורדים ציוד, גלמים ושלטים, דלק, ביטוח והזמן שעובר בין קריאה לקריאה. בקורס מפרקים את החשבון הזה, כי מנעולן שמתמחר בלי לדעת אותו עובד הרבה ונשאר עם מעט.</p>
+<figure style="margin:24px 0">
+<svg viewBox="0 0 400 364" role="img" direction="rtl" aria-labelledby="crsMT crsMD" style="width:100%;height:auto;max-width:470px;display:block;margin:0 auto">
+<title id="crsMT">מהמחיר ללקוח למה שנשאר למנעולן</title>
+<desc id="crsMD">המחשה בלי קנה מידה: מהמחיר שהלקוח משלם יורדים הגלם או השלט, הדלק והנסיעה, הביטוח, הציוד והתחזוקה, והזמן שבין קריאה לקריאה. מה שנשאר אחרי כל אלה הוא ההכנסה של המנעולן.</desc>
+<rect x="8" y="8" width="384" height="40" rx="12" fill="#15213b"/>
+<text x="200" y="33" text-anchor="middle" font-size="14" font-weight="700" fill="#f4a25c">המחיר הוא לא הרווח</text>
+<text x="392" y="66" text-anchor="start" font-size="12.5" font-weight="700" fill="#15213b">המחיר שהלקוח משלם</text>
+<rect x="8" y="73" width="384" height="20" rx="5" fill="#1e4a72"/>
+<text x="392" y="112" text-anchor="start" font-size="12.5" font-weight="700" fill="#15213b">פחות גלם או שלט</text>
+<rect x="8" y="119" width="62" height="20" rx="5" fill="#f4a25c"/>
+<text x="392" y="158" text-anchor="start" font-size="12.5" font-weight="700" fill="#15213b">פחות דלק ונסיעה</text>
+<rect x="70" y="165" width="52" height="20" rx="5" fill="#f4a25c"/>
+<text x="392" y="204" text-anchor="start" font-size="12.5" font-weight="700" fill="#15213b">פחות ביטוח, ציוד ותחזוקה</text>
+<rect x="122" y="211" width="56" height="20" rx="5" fill="#f4a25c"/>
+<text x="392" y="250" text-anchor="start" font-size="12.5" font-weight="700" fill="#15213b">פחות הזמן שבין קריאה לקריאה</text>
+<rect x="178" y="257" width="44" height="20" rx="5" fill="#f4a25c"/>
+<text x="392" y="296" text-anchor="start" font-size="12.5" font-weight="700" fill="#15213b">מה שנשאר לכם</text>
+<rect x="222" y="303" width="170" height="20" rx="5" fill="#2f855a"/>
+<text x="200" y="350" text-anchor="middle" font-size="11.5" fill="#55607a">המחשה, לא בקנה מידה. את החשבון המדויק עושים בקורס</text>
+</svg>
+</figure>
 <h2>למי מתאים קורס מנעולן רכב, ולמי פחות</h2>
 <p>העבודה מתאימה למי שנהנה לפתור בעיה בידיים, מול לקוח לחוץ, ולא תמיד בתנאים נוחים. קריאה יכולה להגיע בלילה, בחניון תת קרקעי בלי קליטה או בגשם, והלקוח עומד ליד ומחכה. מי שזה מלחיץ אותו יתקשה גם אם ילמד את הטכניקה היטב.</p>
 <p>הקורס פחות מתאים למי שמחפש עבודה עם שעות קבועות ומשכורת חודשית מהיום הראשון. מנעולן עצמאי בונה את ההכנסה שלו לאט, מלקוחות שחוזרים וממליצים. אנחנו אומרים את זה כבר בשיחה הראשונה, כי עדיף שתדעו לפני שאתם מתחילים.</p>
+<h2>מבחן התאמה לקורס מנעולן רכב</h2>
+<p>שבע השאלות כאן בודקות את מה שחשוב בעבודה הזו ביום יום. אין תשובות נכונות, ואנגלית או ניסיון טכני הם יתרון ולא תנאי. בסוף תקבלו תשובה, ומשם אפשר להמשיך לשיחה איתנו.</p>
+<!--course-fit-quiz-->
 <h2>הנוהל שלפני כל פתיחה ולפני כל מפתח</h2>
 <p>מנעולן רכב מחזיק בידיים את היכולת לפתוח ולהתניע רכב של מישהו אחר. לכן החלק הזה בקורס לא נתון לשיקול דעת: לפני פתיחת רכב, שכפול או ניתוק קודן מבקשים תעודת זהות ורישיון רכב שמוכיחים שמי שהזמין הוא הבעלים או מורשה מטעמו. בלי זה לא עובדים, גם כשהסיפור נשמע הגיוני.</p>
 <p>כשילד או בעל חיים נעולים ברכב, קודם מתקשרים ל-100 ורק אחר כך למנעולן. במקרה קיצוני שבירת חלון היא הפתרון הנכון, ומנעולן טוב אומר את זה ולא מתעקש על פתיחה נקייה. את המחיר אומרים ללקוח לפני שיוצאים לדרך, לא כשמגיעים.</p>

@@ -6,6 +6,8 @@ export const SITE = {
   url: 'https://carkeynow.co.il',
   phone: '033822752',
   phoneDisplay: '03-382-2752',
+  // וואטסאפ בפורמט בינלאומי בלי + ובלי 0 מוביל, למשל 972501234567. ריק: כפתור הוואטסאפ במבחן ההתאמה לקורס מוסתר
+  whatsapp: '',
   email: 'carkeynow@gmail.com',
   facebook: 'https://www.facebook.com/carkeynow/',
   copyright: '© 2026 מפתח עכשיו',
