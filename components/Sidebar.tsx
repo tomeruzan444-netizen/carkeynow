@@ -193,6 +193,7 @@ const KEY_SERVICES: NavItem[] = [
 const MOTO_RELATED: NavItem[] = [
   { label: 'שחזור מפתח לאופנוע', href: '/שחזור-מפתח-לאופנוע' },
   { label: 'פריצת כיסא אופנוע',  href: '/פריצת-כיסא-אופנוע' },
+  { label: 'שכפול מפתח לאופנוע', href: '/שכפול-מפתח-לאופנוע' },
   { label: 'שכפול מפתח לרכב',    href: '/שכפול-מפתח-לרכב' },
   { label: 'פורץ רכבים',         href: '/פורץ-רכבים' },
 ];
@@ -305,7 +306,7 @@ function getBlocks(slug: string): Block[] {
   }
 
   // Motorcycle
-  if (slug === 'שחזור-מפתח-לאופנוע' || slug === 'פריצת-כיסא-אופנוע') {
+  if (slug === 'שחזור-מפתח-לאופנוע' || slug === 'פריצת-כיסא-אופנוע' || slug === 'שכפול-מפתח-לאופנוע') {
     return [
       { title: 'שירותי אופנוע', items: MOTO_RELATED.filter(m => m.href !== `/${slug}`) },
       { title: 'שירותים לרכב', items: KEY_SERVICES },

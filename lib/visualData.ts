@@ -1339,6 +1339,7 @@ export function getVisualSections(slug: string): VisualSection[] {
   }
 
   // Motorcycle
+  if (slug === 'שכפול-מפתח-לאופנוע') return [];
   if (slug === 'שחזור-מפתח-לאופנוע' || slug === 'פריצת-כיסא-אופנוע') {
     return [
       { type: 'features', heading: 'שירותי אופנוע שאנחנו מציעים', data: { cards: motoFeatures, cols: 2 } },
