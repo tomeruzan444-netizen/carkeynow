@@ -5,6 +5,9 @@ import ContactForm from '@/components/ContactForm';
 import { SITE, NAV_SERVICES, NAV_BRANDS } from '@/lib/siteData';
 import { CITY_REGIONS, citySlug, assertCityRegions } from '@/lib/cityRegions';
 import { WP_PAGES } from '@/lib/wp-pages';
+import FaqAccordion from '@/components/FaqAccordion';
+import { faqHome } from '@/lib/faqData';
+import { AUTHOR } from '@/lib/author';
 
 /* מפיל את הבנייה אם עמוד עיר חסר במפת האזורים או אם שכן לא קיים */
 assertCityRegions(WP_PAGES.map((p) => p.slug));
@@ -303,6 +306,24 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ── FAQ (2026-12-18) ── */}
+      <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <FaqAccordion items={faqHome} />
+        <p className="mt-5 text-sm text-gray-500">
+          התשובות נכתבו על ידי {AUTHOR.name}, {AUTHOR.jobTitle} במפתח עכשיו.
+        </p>
+      </section>
+      <script type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: faqHome.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        }) }} />
 
       {/* ── Final CTA ── */}
       <section style={{ background: 'var(--primary)' }} className="py-10 text-center text-white">
