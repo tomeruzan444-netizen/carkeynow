@@ -1157,6 +1157,9 @@ export function getVisualSections(slug: string): VisualSection[] {
   // שכפול מפתח לפולסטאר: עמוד לפי כללי העמודים החדשים, האינפוגרפיקה בגוף העמוד
   if (slug === 'שכפול-מפתח-לפולסטאר') return [];
 
+  // שכפול מפתח לאקספנג: עמוד לפי כללי העמודים החדשים, האינפוגרפיקה בגוף העמוד
+  if (slug === 'שכפול-מפתח-לאקספנג') return [];
+
   // שכפול מפתח ל-BYD: עמוד לפי כללי העמודים החדשים, האינפוגרפיקה בגוף העמוד
   if (slug === 'שכפול-מפתח-ל-BYD') return [];
 
@@ -1317,6 +1320,7 @@ export function getVisualSections(slug: string): VisualSection[] {
   if (slug === 'פורץ-רכבים-בהוד-השרון') return [];
   if (slug === 'פורץ-רכבים-בגבעתיים') return [];
   if (slug === 'פורץ-רכבים-בכפר-סבא') return [];
+  if (slug === 'פורץ-רכבים-בבת-ים') return [];
 
   // Lockout by city
   if (slug.startsWith('פורץ-רכבים-ב')) {

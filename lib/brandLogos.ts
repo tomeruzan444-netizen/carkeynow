@@ -35,6 +35,7 @@ export const BRAND_LOGOS: Record<string, BrandLogo> = {
   'שכפול-מפתח-לאומודה':   { name: 'אומודה',   logo: '/wp-images/לוגו-אומודה.webp' },
   'שכפול-מפתח-ל-BYD':     { name: 'BYD',      logo: '/wp-images/לוגו-BYD.webp' },
   'שכפול-מפתח-לפולסטאר':  { name: 'פולסטאר',  logo: '/wp-images/לוגו-פולסטאר.webp' },
+  'שכפול-מפתח-לאקספנג':   { name: 'אקספנג',   logo: '/wp-images/לוגו-אקספנג.webp' },
 };
 
 /** מחזיר את הלוגו של עמוד יצרן לפי ה-slug, או undefined אם אין. */

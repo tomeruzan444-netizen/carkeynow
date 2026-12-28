@@ -483,6 +483,7 @@ const NEUTRAL_BRAND: Record<string, { name: string; kind: 'flip' | 'smart' }> = 
   'שכפול-מפתח-לצרי': { name: "צ'רי", kind: 'smart' },
   'שכפול-מפתח-לאומודה': { name: 'אומודה', kind: 'smart' },
   'שכפול-מפתח-לפולסטאר': { name: 'פולסטאר', kind: 'smart' },
+  'שכפול-מפתח-לאקספנג': { name: 'אקספנג', kind: 'smart' },
   'שכפול-מפתח-לגילי': { name: "ג'ילי", kind: 'smart' },
   'שכפול-מפתח-לסקייוול': { name: 'סקייוול', kind: 'smart' },
 };
