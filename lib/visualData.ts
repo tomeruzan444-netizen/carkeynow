@@ -1322,6 +1322,9 @@ export function getVisualSections(slug: string): VisualSection[] {
   if (slug === 'פורץ-רכבים-בכפר-סבא') return [];
   if (slug === 'פורץ-רכבים-בבת-ים') return [];
 
+  // שכפול מפתח לרכב בקריית עקרון: האינפוגרפיקה בגוף העמוד
+  if (slug === 'שכפול-מפתח-לרכב-בקריית-עקרון') return [];
+
   // Lockout by city
   if (slug.startsWith('פורץ-רכבים-ב')) {
     return [
