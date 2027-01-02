@@ -1325,6 +1325,9 @@ export function getVisualSections(slug: string): VisualSection[] {
   // שכפול מפתח לרכב בקריית עקרון: האינפוגרפיקה בגוף העמוד
   if (slug === 'שכפול-מפתח-לרכב-בקריית-עקרון') return [];
 
+  // שכפול מפתח לרכב במכמורת: האינפוגרפיקה בגוף העמוד
+  if (slug === 'שכפול-מפתח-לרכב-במכמורת') return [];
+
   // Lockout by city
   if (slug.startsWith('פורץ-רכבים-ב')) {
     return [
